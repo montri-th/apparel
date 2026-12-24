@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-apparel",
-  "productVersion": "0.1.0",
-  "updatedOn": "2026-12-24",
+  "productVersion": "0.2.0",
+  "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/apparel",
   "liveUrl": "https://montri-th.github.io/apparel/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/apparel/",
-  "releaseTag": "20261224-r1",
+  "releaseTag": "20261225-r1",
   "delivery": {
-    "cacheTag": "?v=20261224-r1"
+    "cacheTag": "?v=20261225-r1"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.7.7"
+    "version": "0.7.8"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -40,37 +40,66 @@
     "rows": "the focused selection: pins, counters, table",
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
-      "listed": 1797,
-      "review": 1541,
-      "default": "listed"
-    }
+      "all": 3338,
+      "listed": 1967,
+      "review": 1371,
+      "default": "all"
+    },
+    "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
   },
+  "everyListing": {
+    "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
+    "records": 3338,
+    "passTheCountRule": 1967,
+    "withoutAProvince": 101,
+    "outOfTotals": 0,
+    "positionNotVerified": 194
+  },
+  "areaMeasure": "brands; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "firstAha": {
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
     "fixtures": {
       "areas": [
         "CMN-TH-0001",
         "CMN-TH-X19C4E42927",
-        "CMN-TH-0007"
+        "CMN-TH-0006"
       ],
       "names": [
         "สยาม",
         "ราชประสงค์–ชิดลม",
-        "พร้อมพงษ์"
+        "ห้าแยกลาดพร้าว–พหลโยธิน"
       ],
-      "brands": 70,
-      "totalBrands": 111,
-      "outlets": 156,
-      "totalOutlets": 1797
+      "brands": 115,
+      "totalBrands": 177,
+      "listings": 253,
+      "totalListings": 3338
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "venueCampus": {
+    "rule": "a listing in a mall shows every building of the mall's checked site (at the owner's request, release 0.2.0)",
+    "module": "js/shell/venue-campus.js",
+    "ownedBy": "the shared shell (citymeter-shell 0.7.8): never edited in one repository",
+    "sites": {
+      "path": "../shoppingcenter/data/venue-sites.json",
+      "from": "CityMETER · Shopping Center",
+      "count": 394,
+      "checked": [
+        "2026-11-06",
+        "2026-12-16"
+      ]
+    },
+    "buildings": "the basemap's OpenStreetMap buildings; CityMETER's own only where OpenStreetMap has none",
+    "heights": "basemap or modelled heights, for the picture: not a measurement",
+    "notDrawn": "a shop's unit inside the mall",
+    "withoutASite": "the building the mall's own point stands in"
   },
   "data": {
     "master": {
       "title": "CityMETER Apparel Stores Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "1d2ed7abda52d4717b85a6ccd6a931e5b42b5add5ec7a5e034e7e086b4977f16",
-      "exportedOn": "2026-12-24",
+      "exportSha256": "081014e4d6c0cae70c1565b3e8e6ec9b0274fa4fce97aefe9360e526da583c0a",
+      "exportedOn": "2026-12-25",
       "rows": 3338
     },
     "countRule": {
@@ -78,46 +107,57 @@
       "en": "One count per store or point of sale of the apparel brands in the research list, as the brand, a retailer or a shopping centre publishes it, with a province; listings waiting to be confirmed as a store or a counter are not counted."
     },
     "files": {
-      "data/shops.json": "1c32bf01b60628c4947ab76aba1d7be7d7f6fea46ffa110de26bac1a2db54747",
-      "data/neighborhoods.geojson": "da4e5074ce81fe4bfdf3452a1346ea7c441f0367a8e18cb55527c4b640ec9c3e",
-      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
-      "data/venue-buildings.geojson": "70e6427ef5a457f0e014a07c26b042b8430b6fc121fa658812f0cb23dd9f7406",
-      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
-      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+      "data/shops.json": "853775bc12939af7eab0d9a3d0ce070aa7e3bd6654fcced027b39850848c9a65",
+      "data/neighborhoods.geojson": "c8424e78a91dc0830ef3aa6a31f9b085af1e4beaa2e754c12cd63bc3726dd49e",
+      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
+      "data/venue-buildings.geojson": "f80cbf8d580589f157272e0afbb1fb24843770b922bb08cfbfdcd1f576a60a14",
+      "data/brand-logos.json": "3263ed117ead6496ebe0d7227d4c2f4828345213609639b425cd0bd8a3477348",
+      "data/venue-logos.json": "031380a84e80e19f440bf634d449bad91d3de9a4c1f5b351c2c34083fc3f59ab",
+      "assets/brand-logos.svg": "5c3fedad0018f1543e54071839f0e7e306da9df6255c01c2cac5f23234bfd430",
+      "assets/venue-logos.svg": "51095e8d65e485560522a19dc7e5e3faeade914fab75a32ecc0ce8ce07ac9efc",
+      "assets/brand-logos-manifest.json": "8272ccd3c07dca2c235635a48bc7b79eb36da08c38fc43a31946e407ef9cf44d"
     },
     "counts": {
       "records": 3338,
-      "listed": 1797,
-      "review": {
-        "no_province": 173,
-        "held": 1367,
-        "not_counted": 1
-      },
-      "listedPlaced": 1536,
+      "listed": 1967,
+      "waiting": 1371,
+      "withProvince": 3237,
+      "outOfTotals": 0,
+      "placed": 2528,
       "placedBy": {
-        "host": 472,
-        "own": 1012,
-        "venue": 52
+        "own": 1603,
+        "host": 565,
+        "unverified": 194,
+        "venue": 166
       },
-      "brands": 111,
-      "provinces": 74,
+      "brands": 177,
+      "listedBrands": 112,
+      "provinces": 76,
       "venues": 152,
-      "neighbourhoods": 122,
-      "listedInNeighbourhoods": 588,
+      "neighbourhoods": 124,
+      "inNeighbourhoods": 974,
       "segments": {
-        "fashion": 324,
-        "casual": 584,
-        "other": 28,
-        "lingerie": 511,
-        "accessories": 74,
-        "sport": 276
+        "fashion": 729,
+        "casual": 1338,
+        "lingerie": 632,
+        "other": 50,
+        "accessories": 101,
+        "sport": 488
+      },
+      "review": {
+        "held": 1367,
+        "not_counted": 1,
+        "no_province": 3
       }
+    },
+    "sourceLinksWithheld": {
+      "line_id": 9
     },
     "checkedRange": [
       "2026-10-21",
-      "2026-11-03"
+      "2026-11-07"
     ],
-    "exportedOn": "2026-12-24"
+    "exportedOn": "2026-12-25"
   },
   "areaContext": {
     "measure": "population-age-15-59",
@@ -127,18 +167,37 @@
     "en": "People aged 15–59 in the register",
     "rule": "context for the area, never a number of customers; no forecast; one definition per line"
   },
+  "logos": {
+    "brands": {
+      "onPage": 177,
+      "withMark": 169,
+      "ownMark": 122,
+      "markOfAnotherParty": 47,
+      "notShown": {
+        "identity_not_settled": 2,
+        "no_file_in_register": 6
+      },
+      "spriteBytes": 826599
+    },
+    "venues": {
+      "withMark": 69,
+      "of": 152
+    },
+    "rights": "marks belong to their owners; collecting a file is not a trademark licence"
+  },
   "notPublished": [
     "telephone numbers",
     "street addresses",
+    "e-mail addresses",
+    "LINE accounts and personal accounts, also inside a source link (the site is named instead)",
     "personal names",
     "researcher notes",
-    "links into the research workspace",
-    "brand and venue logos (this release)"
+    "links into the research workspace"
   ],
   "limitations": [
     "Listings are source observations (brands' own store locators and shopping centres' directories), not field-verified operating apparel stores.",
     "Coverage is what the research collected, not a census of every one of the apparel stores in Thailand.",
-    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
     "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
     "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
     "Do not infer sales, footfall, income or demand from presence."

@@ -204,7 +204,6 @@
   }
  ],
  "point": {
-  "strict": true,
   "own": [
    "source_point_unverified",
    "official_locator_point_unverified"
@@ -212,12 +211,31 @@
   "host": [
    "host_context_only"
   ],
+  "unverified": [
+   "not_collected"
+  ],
+  "unverifiedRole": [
+   "not_collected"
+  ],
+  "rejected": [
+   "source_point_held"
+  ],
+  "rejectedRole": [
+   "source_point_held_named_host_review",
+   "withheld_pending_host_reconciliation",
+   "withheld_out_of_country_bounds",
+   "source_point_held_pending_complex_unit_identity"
+  ],
   "notWhen": [
    {
     "count_level_reason": [
      "point_held"
     ]
    }
+  ],
+  "raw": [
+   "raw_source_latitude",
+   "raw_source_longitude"
   ]
  },
  "venueLinks": [
@@ -242,6 +260,20 @@
    ]
   }
  ],
+ "logos": {
+  "status": {
+   "ได้ไฟล์จากแบรนด์": "own",
+   "ได้ไฟล์จากร้านค้า/แหล่งอื่น": "other_source",
+   "ยังหาไฟล์ที่เหมาะสมไม่พบ": "none",
+   "ยังไม่ได้เก็บ": "none",
+   "ต้องยืนยันตัวตนก่อนจับคู่": "unsettled"
+  },
+  "rolePattern": "บทบาท: ([a-z_]+)",
+  "roles": {
+   "brand_primary": "brand"
+  },
+  "darkPattern": "needs a dark surface|use dark backing"
+ },
  "personLabel": "ร้านเสื้อผ้า (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a store or point of sale of an apparel brand, as the brand, a retailer or a shopping centre publishes it — not a field-verified shopfront",
  "countRuleTh": "นับหนึ่งรายการต่อสาขาหรือจุดขายของแบรนด์เสื้อผ้าในรายชื่อวิจัย ตามรายชื่อที่แบรนด์ ผู้ค้าปลีก หรือศูนย์การค้าเผยแพร่ ที่ระบุจังหวัดได้ ไม่รวมรายการที่รอยืนยันว่าเป็นร้านหรือเคาน์เตอร์",
@@ -249,7 +281,7 @@
  "limitations": [
   "Listings are source observations (brands' own store locators and shopping centres' directories), not field-verified operating apparel stores.",
   "Coverage is what the research collected, not a census of every one of the apparel stores in Thailand.",
-  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
   "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
   "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
   "Do not infer sales, footfall, income or demand from presence."
