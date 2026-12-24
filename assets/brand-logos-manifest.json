@@ -1,0 +1,4818 @@
+{
+ "version": "2026-12-25-r1",
+ "createdOn": "2026-12-25",
+ "count": 169,
+ "files": 169,
+ "publicationBasis": {
+  "kind": "brand_identity_display_at_the_owners_request",
+  "scope": "Identify brands on pins, lists and details of this demo.",
+  "rightsStatement": "Brand marks remain the property of their owners. Collecting a file and showing it to identify a brand in this demo is not a trademark licence and implies no endorsement."
+ },
+ "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, cropped, recoloured or traced; WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 108 on LDS surface-soft stone #E5E9E6, 40 on white #FFFFFF, 21 on dark #182327.",
+ "renditionRule": "r3-side160-svg30000-q90-ceil12000",
+ "masterExportSha256": "081014e4d6c0cae70c1565b3e8e6ec9b0274fa4fce97aefe9360e526da583c0a",
+ "outputs": [
+  {
+   "path": "assets/brand-logos.svg",
+   "sha256": "5c3fedad0018f1543e54071839f0e7e306da9df6255c01c2cac5f23234bfd430",
+   "bytes": 826599,
+   "symbols": 169
+  }
+ ],
+ "coverage": {
+  "brandsOnPage": 177,
+  "brandsInRegisterTab": 177,
+  "marksShown": 169,
+  "ownMark": 122,
+  "otherPartyMark": 47,
+  "byRole": {
+   "brand": 122,
+   "brand_other_source": 47
+  },
+  "notShown": {
+   "identity_not_settled": 2,
+   "no_file_in_register": 6
+  },
+  "brandsWithoutRegisterRow": 0,
+  "registerBrandsWithoutListing": 68,
+  "sourceLinksWithheld": {
+   "line_id": 5
+  }
+ },
+ "inputs": [
+  {
+   "originalSHA256": "00aa5d5879f656438de71d9d76b54f2f34deace202bd7d75a9cfe37683626911",
+   "originalBytes": 3876,
+   "originalMime": "image/png",
+   "originalWidth": 346,
+   "originalHeight": 37,
+   "renditionSHA256": "2d2aea6f1f5944e4a79814fcf617da833e8c7c56e4083879abd3b02a6d344ee8",
+   "renditionBytes": 2048,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 17,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-00aa5d5879f65643-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-b358f19add55e50c94",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "01e061a81bcbdbeb7bf1a485a051d89fc7dfc640802ac35f4f6860438ac062ef",
+   "originalBytes": 4467,
+   "originalMime": "image/png",
+   "originalWidth": 400,
+   "originalHeight": 100,
+   "renditionSHA256": "19c87ae4c6432d9b5581f083e4bbf048d750cc07260c657ff67f4e4307993d8e",
+   "renditionBytes": 2260,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 40,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-01e061a81bcbdbeb-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-2d6f007491b6300ce5",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "0356e187674045a6596c1cd26db60a390746f470805fb3f54bf11f111872e476",
+   "originalBytes": 7058,
+   "originalMime": "image/jpeg",
+   "originalWidth": 320,
+   "originalHeight": 320,
+   "renditionSHA256": "2f92bed156e693c4e0dce6923b587878b9d2234ebce930b65035346d192f6f85",
+   "renditionBytes": 1734,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-0356e187674045a6-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-590139c1bbc5ef84a8",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "0488c1176dc25b96e18e341531086ada75bd110acb5fef73ab5c496d9bcb3bbc",
+   "originalBytes": 3878,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 6324.0,
+   "originalHeight": 884.0,
+   "renditionSHA256": "0488c1176dc25b96e18e341531086ada75bd110acb5fef73ab5c496d9bcb3bbc",
+   "renditionBytes": 3878,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 6324.0,
+   "renditionHeight": 884.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-0488c1176dc25b96-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-0698b5770b6fe43acf",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "04e55d4c286741375d33d441f925dbd915d8bcf0c97124e7610feb041e08d658",
+   "originalBytes": 56816,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "86b22801f3b99c6053c5440c80187cbb155ca67756ed01049350b22fd56a3f87",
+   "renditionBytes": 1768,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-04e55d4c28674137-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-2401c83748669c7a86",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "05f59182f2afd948744ae81cd64c180242c3f00d5f96ac85f6568648fa27fcf8",
+   "originalBytes": 4500,
+   "originalMime": "image/webp",
+   "originalWidth": 1050,
+   "originalHeight": 156,
+   "renditionSHA256": "b3a0d62a846c2f9554390fb8b076d3f4538601746348c49d2fa8ecbd523a92cd",
+   "renditionBytes": 2604,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 24,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-05f59182f2afd948-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-88ba772b3ad11277c9",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "083cc7e04395d9fd479b10d0574be46bd60ded2b7878be8f979edc31a87ee62d",
+   "originalBytes": 3363,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 69.27,
+   "originalHeight": 27.71,
+   "renditionSHA256": "083cc7e04395d9fd479b10d0574be46bd60ded2b7878be8f979edc31a87ee62d",
+   "renditionBytes": 3363,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 69.27,
+   "renditionHeight": 27.71,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-083cc7e04395d9fd-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-1c0804ae4e9e0b9ee2",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "09d96f0f07ff1dec312892a8289d1efb9db756d3d6194876dd6223e5ceb51644",
+   "originalBytes": 3900,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 496.68,
+   "originalHeight": 69.06,
+   "renditionSHA256": "09d96f0f07ff1dec312892a8289d1efb9db756d3d6194876dd6223e5ceb51644",
+   "renditionBytes": 3900,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 496.68,
+   "renditionHeight": 69.06,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-09d96f0f07ff1dec-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-3867fe1d9e956bd3bb",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "0b7c0362cb3ac8eb12672802bebcb02e9f7b0e569f72fcaf0670fbc2e9f439e0",
+   "originalBytes": 3024,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 100.0,
+   "originalHeight": 49.54,
+   "renditionSHA256": "0b7c0362cb3ac8eb12672802bebcb02e9f7b0e569f72fcaf0670fbc2e9f439e0",
+   "renditionBytes": 3024,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 100.0,
+   "renditionHeight": 49.54,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-0b7c0362cb3ac8eb-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-016",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "0dca6c6fc89dd6ce8ed9bd1b14f740cf98c09c627901f420304503777e30bd86",
+   "originalBytes": 3841,
+   "originalMime": "image/jpeg",
+   "originalWidth": 368,
+   "originalHeight": 368,
+   "renditionSHA256": "f964c6c983b85f2a3c563189f35c6318e52d78cb67bdd4be9a1f98a7681cae07",
+   "renditionBytes": 946,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-0dca6c6fc89dd6ce-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-8448ebc85d4b37e5de",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "0e89786525ec1655407eb2c8a0dfdb5e6b26fd7bb7889b99275436b06d52f162",
+   "originalBytes": 5736,
+   "originalMime": "image/jpeg",
+   "originalWidth": 290,
+   "originalHeight": 290,
+   "renditionSHA256": "db3cde84e3f7ff81f03eb758313de5a2efa5144e575f5a1efc9911f58abfbc9f",
+   "renditionBytes": 2388,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-0e89786525ec1655-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-cf3048b5ce00446b10",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "123e8b5505b4a9526650b1eeab4b2554788199546d10f853ee46c19ee8604eb3",
+   "originalBytes": 9351,
+   "originalMime": "image/png",
+   "originalWidth": 620,
+   "originalHeight": 260,
+   "renditionSHA256": "0c87148ce5125841c59d3902275b7317b61d5873c6b40d4e9a34cf77d20150ca",
+   "renditionBytes": 1670,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 67,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-123e8b5505b4a952-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-a030ef501c9a",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "12f36d6af2e5051dad71ec365d024b0d6f5d44bc4dc44fa462f247c1599671c6",
+   "originalBytes": 5494,
+   "originalMime": "image/jpeg",
+   "originalWidth": 290,
+   "originalHeight": 290,
+   "renditionSHA256": "c8936ccaeefb0346e6b366fd92c3b86d54d9be004a00d6f5c4c31db39c3054cc",
+   "renditionBytes": 2078,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-12f36d6af2e5051d-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-df1b74905bd9dcce30",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "1491df8eb4569218b84b19ca0e278b7f640d0d0e2347c3dbdf7f936be7717a1c",
+   "originalBytes": 4068,
+   "originalMime": "image/jpeg",
+   "originalWidth": 290,
+   "originalHeight": 290,
+   "renditionSHA256": "1d20fa644e9510740a7e4c8c102b7e24865b0af755dbe6d476f1291da7cc7b0c",
+   "renditionBytes": 1560,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-1491df8eb4569218-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-03b2677f8739618eb3",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "14ab3a2278b752199809048d6ad5795ba50e25ce350a3c1b994c21fd2874a7b5",
+   "originalBytes": 3440,
+   "originalMime": "image/png",
+   "originalWidth": 90,
+   "originalHeight": 60,
+   "renditionSHA256": "c3c731c53c2a4e3b450c8d280221e3a405d71f09f5500af9bc3b033b05930e0a",
+   "renditionBytes": 1766,
+   "renditionMime": "image/webp",
+   "renditionWidth": 90,
+   "renditionHeight": 60,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-14ab3a2278b75219-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-a1b062ec5ae8f3bc1c",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "14c1637a604666e1f69de1b5287797f373784293ff702c872c8f1fd1ad31cec7",
+   "originalBytes": 23089,
+   "originalMime": "image/png",
+   "originalWidth": 400,
+   "originalHeight": 400,
+   "renditionSHA256": "daa30ef80f9267b812b297c5b9c5ace95802c8d5d56b6a92dc17cf07844d8895",
+   "renditionBytes": 4606,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-14c1637a604666e1-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-02f3c8e9896c0ab95e",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "15c3e62b86e4958972083fc2094f9dc678799f0d0f44088155a152112b464a9d",
+   "originalBytes": 1974,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 180.23,
+   "originalHeight": 35.1,
+   "renditionSHA256": "15c3e62b86e4958972083fc2094f9dc678799f0d0f44088155a152112b464a9d",
+   "renditionBytes": 1974,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 180.23,
+   "renditionHeight": 35.1,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-15c3e62b86e49589-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-47472c1594d0944226",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "1b3276165d0518ace7db9f990bd3468d96a5bfa1840751607ae43f68c554e113",
+   "originalBytes": 730,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 732.0,
+   "originalHeight": 350.0,
+   "renditionSHA256": "1b3276165d0518ace7db9f990bd3468d96a5bfa1840751607ae43f68c554e113",
+   "renditionBytes": 730,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 732.0,
+   "renditionHeight": 350.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-1b3276165d0518ac-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-247610f4dedd4ab724",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "1b62dcc3461a98ac82d890349df733a6ffb28d4d780da1e6d6bcc56606914b01",
+   "originalBytes": 21030,
+   "originalMime": "image/png",
+   "originalWidth": 1200,
+   "originalHeight": 628,
+   "renditionSHA256": "8b1c7b8669a8ed945f473d2c78cb6268312b5d3f3a9aabee9e0a85bcb15ff673",
+   "renditionBytes": 408,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 84,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-1b62dcc3461a98ac-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-014",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "1faebe9b05c7b957b235988e140caa0ee3c440edee52afeec09d39317322b53b",
+   "originalBytes": 2046,
+   "originalMime": "image/png",
+   "originalWidth": 80,
+   "originalHeight": 24,
+   "renditionSHA256": "cfcdc76fff4afab8068b41a58a24166c12e4d2f963747a47e10502db4b249c18",
+   "renditionBytes": 1042,
+   "renditionMime": "image/webp",
+   "renditionWidth": 80,
+   "renditionHeight": 24,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-1faebe9b05c7b957-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-0bda61a54af46aaba2",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "1fc9b710a3d7210c2eb52d99825615d0b726739deba0405b95a90e5af9e594b1",
+   "originalBytes": 2541,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 159.0,
+   "originalHeight": 48.0,
+   "renditionSHA256": "1fc9b710a3d7210c2eb52d99825615d0b726739deba0405b95a90e5af9e594b1",
+   "renditionBytes": 2541,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 159.0,
+   "renditionHeight": 48.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-1fc9b710a3d7210c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-d860faf6eaf1ecaee2",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "20e918d77111b86eb3d331afcb4b7b6eb759d9c37cb662c7c7bdd60295e60c29",
+   "originalBytes": 2371,
+   "originalMime": "image/png",
+   "originalWidth": 240,
+   "originalHeight": 240,
+   "renditionSHA256": "db88199c44d9a7c8c8ede545999ef5d9151cedb8f6625801b841de901928b6cb",
+   "renditionBytes": 2914,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-20e918d77111b86e-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-d0571ddc007f346888",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "226b14b8374e516f0cd7a3d8761b5a4838fc20ad9a195ab823ae899e537d6654",
+   "originalBytes": 5953,
+   "originalMime": "image/png",
+   "originalWidth": 120,
+   "originalHeight": 49,
+   "renditionSHA256": "a62aadfb25d20ab04cedc7bf8b77a634b88ea6e4b5e3b856259a816c1b9c85c2",
+   "renditionBytes": 3288,
+   "renditionMime": "image/webp",
+   "renditionWidth": 120,
+   "renditionHeight": 49,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-226b14b8374e516f-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-1508b697895abf03d5",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "23c57c723aabdacda2a1282a784e97a9df1f5315b0868327c9c5394e124181ef",
+   "originalBytes": 7251,
+   "originalMime": "image/png",
+   "originalWidth": 309,
+   "originalHeight": 126,
+   "renditionSHA256": "25a55fb7e6534b2544bc52a06c35915828cfa8e9af9b71320edf146bfd0a7bd2",
+   "renditionBytes": 3800,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 65,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-23c57c723aabdacd-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-917c0a7b054bbbd3ef",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "255fb4495524f1e3151c709da4abcbee9d74534b2a04f77393b66095e58c9d60",
+   "originalBytes": 19499,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 3779.53,
+   "originalHeight": 2392.0,
+   "renditionSHA256": "255fb4495524f1e3151c709da4abcbee9d74534b2a04f77393b66095e58c9d60",
+   "renditionBytes": 19499,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 3779.53,
+   "renditionHeight": 2392.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-255fb4495524f1e3-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-85df247dca82bfeb62",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "25edb65be72d18a31ef8a9f6e183ada8389e53c17f195506bf8b2b3eaeef8f9e",
+   "originalBytes": 27009,
+   "originalMime": "image/png",
+   "originalWidth": 866,
+   "originalHeight": 250,
+   "renditionSHA256": "8b08985ea1f23e6c3753d729a7654eef6296b7b9639b87aade4cded87b3bb233",
+   "renditionBytes": 4854,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 46,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-25edb65be72d18a3-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-Dd7c1e889a2b",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "267213f50e61631bb3951d3c00e519f7111e196d6589a99da0e68778797923f5",
+   "originalBytes": 43255,
+   "originalMime": "image/png",
+   "originalWidth": 5738,
+   "originalHeight": 625,
+   "renditionSHA256": "5139d4512b498f33fa8bff7c2195a9ed28832b6b0689f156bd684eb8bb95815f",
+   "renditionBytes": 1254,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 17,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-267213f50e61631b-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-36f763ee876803e5b9",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "2ce5ac5d90f2e35a9b59b45490a8ea6e0404687d08d8c0f8c407259fe1f2e581",
+   "originalBytes": 3926,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "deb98a1e3c202fa159ced1bf1642df6bab084a966865cbbcea37cc1e2847545c",
+   "renditionBytes": 2836,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-2ce5ac5d90f2e35a-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-ffc0b22e956c7b781d",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "2d2c362c356f13295e9e395d85ffb09bb3ab25f024ad66d88da234dfac519bc3",
+   "originalBytes": 7106,
+   "originalMime": "image/jpeg",
+   "originalWidth": 290,
+   "originalHeight": 290,
+   "renditionSHA256": "51d0b32d37c3e3e93f2ce191a65c13fd58939ad7ce01d561cc2789f36da5cd85",
+   "renditionBytes": 2670,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-2d2c362c356f1329-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-f80671ab3152851d40",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "2d39d4f989674905808e0367e38fff985648ed8490cdbc652e81c3bf8f2dc801",
+   "originalBytes": 19988,
+   "originalMime": "image/png",
+   "originalWidth": 440,
+   "originalHeight": 300,
+   "renditionSHA256": "90c39d2513961a3b8ef02a8bc729168a346381a58de28f148a6edcfb2bc97e17",
+   "renditionBytes": 3384,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 109,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-2d39d4f989674905-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-082",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "303b860fab14da6caf3f645addd26f02e125d2b072004f2d3d8a7e14b6c7a0c2",
+   "originalBytes": 42114,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "4795f376b386c5634681fc8d36711dfb021603adc06885f9a42aa659c2f5c982",
+   "renditionBytes": 884,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-303b860fab14da6c-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-18ae79fac1952555a3",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "3056093cf40cbe8f5a418e455f3e59d9490e7e0287e8af01d494255987dfe899",
+   "originalBytes": 4205,
+   "originalMime": "image/png",
+   "originalWidth": 400,
+   "originalHeight": 58,
+   "renditionSHA256": "322913a5a2b794567fc6242caef94d4667e28228a8e9223b6d744f30fb6c2a34",
+   "renditionBytes": 1560,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 23,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-3056093cf40cbe8f-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-b2e98d19a8895417ad",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "31ed71679fe88649b5db1423d12ca8e9a508419681c81f35f7823bf568175d44",
+   "originalBytes": 1622,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 170.0,
+   "originalHeight": 38.0,
+   "renditionSHA256": "31ed71679fe88649b5db1423d12ca8e9a508419681c81f35f7823bf568175d44",
+   "renditionBytes": 1622,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 170.0,
+   "renditionHeight": 38.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-31ed71679fe88649-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-f4397b4805e00143d3",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "326443fb138ec7d89885a438906f66c6a9fe26bf37cf324117666260a31e9ed7",
+   "originalBytes": 53424,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 4046.0,
+   "originalHeight": 678.0,
+   "renditionSHA256": "3f27c3ae5df23b5ebcca7cc40642f3e2c14969423049f65b3d68ff156a327d4f",
+   "renditionBytes": 1612,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 27,
+   "rendition": "rasterised",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-326443fb138ec7d8-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-5f2a1f9c5efc87d8d6",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "39bc51e2bb48b4f1ca56d4b92fc9f8a9bc319d11aadc1cd7ce470cf3c46a761a",
+   "originalBytes": 2637,
+   "originalMime": "image/png",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "54d62017c24171163d46fe5725f74d19347148a64a33aeccdd97bb4f91745581",
+   "renditionBytes": 4106,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-39bc51e2bb48b4f1-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-5e9f0f4a3bf38fe87e",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "3adbc27d51f880826abf3f47be08ca339a50742f6a32a6979b6d28be6a11381f",
+   "originalBytes": 34831,
+   "originalMime": "image/png",
+   "originalWidth": 1500,
+   "originalHeight": 450,
+   "renditionSHA256": "ae80c52b3cb31de3f0c6ecdf0102fa7e2ce06d54753b9dd4ef27521a301e0069",
+   "renditionBytes": 4854,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 48,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-3adbc27d51f88082-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-de56d0c68ff0",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "3aeae95d8e7e2760000a5a10a3aebafb985463130a598e5f39cb3af8b0c68647",
+   "originalBytes": 5623,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 525.5,
+   "originalHeight": 50.88,
+   "renditionSHA256": "3aeae95d8e7e2760000a5a10a3aebafb985463130a598e5f39cb3af8b0c68647",
+   "renditionBytes": 5623,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 525.5,
+   "renditionHeight": 50.88,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-3aeae95d8e7e2760-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-ffbaa99d9493",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "3b10e825f4aba59ac0fe40af2e99ab422f1db0fde605f428cebb2fa8afeac11f",
+   "originalBytes": 3727,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "62ae7fdb616c75a22ffc503e4992ced0a05b738b89ab18db597e3ef1157813ef",
+   "renditionBytes": 2602,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-3b10e825f4aba59a-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-c67a1f15fe300d7331",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "3b80417cc9de2a7eb61fa245e4c9999b1001190cf245d66595a1ce062cddd4f5",
+   "originalBytes": 3879,
+   "originalMime": "image/png",
+   "originalWidth": 201,
+   "originalHeight": 200,
+   "renditionSHA256": "4835e40f375124ad024ea7b6e879368bcfad0b06ca90c03387a483213f99ca44",
+   "renditionBytes": 2398,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 159,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-3b80417cc9de2a7e-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-aeea726deaca9ec684",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "3ba0e38268f56cf43e92168be18ab3d973f3149765fa9bf9e0e495c57325305e",
+   "originalBytes": 18071,
+   "originalMime": "image/png",
+   "originalWidth": 600,
+   "originalHeight": 125,
+   "renditionSHA256": "b4f57a6dd03d501aeab979c416b6370b31141639f6c264dfa8652221bf93a2f6",
+   "renditionBytes": 2316,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 33,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-3ba0e38268f56cf4-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-f1abe1b083d12d181a",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "3e9c24d390bb4a3dc6e8b62c382cea8a8c5486fb3e398d038a317edf83b6c9b3",
+   "originalBytes": 3858,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "23254c2965984dd36b98caca62ee0b9b55086bf3c4299fe1683878e278e7ea69",
+   "renditionBytes": 2566,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-3e9c24d390bb4a3d-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-52d0f1753379497204",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "41a6fe0066fc26deb932bf594438f27e544d9bacd5b51f81482f967c02d9badf",
+   "originalBytes": 70476,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "81e053697da8d5625f3804f6aadf4cca21138229b004b2b68ce3123d1afb264d",
+   "renditionBytes": 1612,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-41a6fe0066fc26de-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-864ea39fe7e2b27155",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "41c14924a096a4d97619dc4e0ff9af07ca2170140255aaee7bccd993ff642549",
+   "originalBytes": 2680,
+   "originalMime": "image/png",
+   "originalWidth": 104,
+   "originalHeight": 41,
+   "renditionSHA256": "b565caadf2f96529dc652296f95133974a9e14551c868ea10c28652cdb5a8f20",
+   "renditionBytes": 1638,
+   "renditionMime": "image/webp",
+   "renditionWidth": 104,
+   "renditionHeight": 41,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-41c14924a096a4d9-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-8def3bf5d78abb247b",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "443bebbdb30515357844cea197e3d9b9a018c3698ff2cc86353d089ed778f99e",
+   "originalBytes": 4777,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "188874322ab9551f62b21156999c5cc0168f3ae4e082432c52b3c9f6232af744",
+   "renditionBytes": 2756,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-443bebbdb3051535-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-70b50f3421e614638c",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "45aa52e7af5afcdb532ce3ed5f46f19fe7168c2766971402db4336304650a039",
+   "originalBytes": 32408,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 384.0,
+   "originalHeight": 86.0,
+   "renditionSHA256": "e986fbc53a7754eb61a5fc4dc92b85344f474b555eb393ad709261c2ad66cbc8",
+   "renditionBytes": 1620,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 36,
+   "rendition": "rasterised",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-45aa52e7af5afcdb-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-da20ac0b26864ae683",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "4740d40461ed91718de79c3e1960f64f1772f2eedc2960530c92a872820b1b49",
+   "originalBytes": 1270,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 642.0,
+   "originalHeight": 150.0,
+   "renditionSHA256": "4740d40461ed91718de79c3e1960f64f1772f2eedc2960530c92a872820b1b49",
+   "renditionBytes": 1270,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 642.0,
+   "renditionHeight": 150.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-4740d40461ed9171-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-013",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "47752aca29e442174a3f6418b3cd0e20749b07ea5a07c81bc637373349118a1b",
+   "originalBytes": 1929,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 99.0,
+   "originalHeight": 21.0,
+   "renditionSHA256": "47752aca29e442174a3f6418b3cd0e20749b07ea5a07c81bc637373349118a1b",
+   "renditionBytes": 1929,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 99.0,
+   "renditionHeight": 21.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-47752aca29e44217-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-28a608c7ef2dc2a07a",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "47d7ddbaa232728dd14662693a5816fe750da8fda6173cb805eb1fa9a799a37e",
+   "originalBytes": 1741,
+   "originalMime": "image/png",
+   "originalWidth": 130,
+   "originalHeight": 49,
+   "renditionSHA256": "dd1a6647a7d40a207a2444023cdbaa041f48fd5ad1d410008a650b4cac8c0a64",
+   "renditionBytes": 772,
+   "renditionMime": "image/webp",
+   "renditionWidth": 130,
+   "renditionHeight": 49,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-47d7ddbaa232728d-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-3c103538dfa34e6b41",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "4d95e65b1c5c3de652853ad1a0b3ad0bcf73cc860876fa9eba2882e690d0a559",
+   "originalBytes": 1590,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 42.0,
+   "originalHeight": 24.0,
+   "renditionSHA256": "4d95e65b1c5c3de652853ad1a0b3ad0bcf73cc860876fa9eba2882e690d0a559",
+   "renditionBytes": 1590,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 42.0,
+   "renditionHeight": 24.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-4d95e65b1c5c3de6-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-015",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "4e03880de0dc22f95f1ace1734fb7795777769b28698c1d555788b5eabd31bc1",
+   "originalBytes": 5602,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 120.0,
+   "originalHeight": 98.0,
+   "renditionSHA256": "4e03880de0dc22f95f1ace1734fb7795777769b28698c1d555788b5eabd31bc1",
+   "renditionBytes": 5602,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 120.0,
+   "renditionHeight": 98.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-4e03880de0dc22f9-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-f7d7bb352a14ea9fc3",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "50a9e6f0586a493f49e280c2406d7f4f321127053a8e049429922245e49a08b1",
+   "originalBytes": 55927,
+   "originalMime": "image/jpeg",
+   "originalWidth": 300,
+   "originalHeight": 240,
+   "renditionSHA256": "022c38e5147215b31a28fe5cd2ca1c0548b81aa558c14a3a931edb0c676c2cd7",
+   "renditionBytes": 3708,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 128,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-50a9e6f0586a493f-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-edc7f37cab96cdfdec",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "544bf4cb133a75a705300c44daf43354926242aa90579d0ef727ec1446a57f1e",
+   "originalBytes": 1393,
+   "originalMime": "image/png",
+   "originalWidth": 80,
+   "originalHeight": 28,
+   "renditionSHA256": "f9b452b058bcb6da010f2362829153d437adbce5298a10382d4d773252961b54",
+   "renditionBytes": 568,
+   "renditionMime": "image/webp",
+   "renditionWidth": 80,
+   "renditionHeight": 28,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-544bf4cb133a75a7-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-9be28bbe03fa7c43e9",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "55284d95e25ba19a3fb6d72aaaf8a0b392f174399efae9070dcb7e6db61d1f38",
+   "originalBytes": 2313,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 160.0,
+   "originalHeight": 164.0,
+   "renditionSHA256": "55284d95e25ba19a3fb6d72aaaf8a0b392f174399efae9070dcb7e6db61d1f38",
+   "renditionBytes": 2313,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 160.0,
+   "renditionHeight": 164.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-55284d95e25ba19a-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-6c3276cf15e87cecbb",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "56835872c5c26cace71b4cb6b5630ddfee460b8ac5df8b3362e8e215cde43d9d",
+   "originalBytes": 6915,
+   "originalMime": "image/jpeg",
+   "originalWidth": 320,
+   "originalHeight": 320,
+   "renditionSHA256": "7575d87a402889039dffb716599e46f5da8f714a0485ddcfdbebc59c507d2e5d",
+   "renditionBytes": 1718,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-56835872c5c26cac-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-fd4682e30558363e47",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "593cd478cf8edb3cc0290f96dc0dd3bc532519bd92c7f54cea11da64318e5e74",
+   "originalBytes": 2774,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 247.0,
+   "originalHeight": 28.0,
+   "renditionSHA256": "593cd478cf8edb3cc0290f96dc0dd3bc532519bd92c7f54cea11da64318e5e74",
+   "renditionBytes": 2774,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 247.0,
+   "renditionHeight": 28.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-593cd478cf8edb3c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-fa6e0c5edd19",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "59c46fbe4377cd672faaab44b7b1c490a4350745f8f56b289e8727e538b7d973",
+   "originalBytes": 2368,
+   "originalMime": "image/png",
+   "originalWidth": 170,
+   "originalHeight": 50,
+   "renditionSHA256": "ddeeabf16fb1c0c1c477a2d2a856ef73d9c2c4e0b58e760c47222f19fbc5e668",
+   "renditionBytes": 3372,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 47,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-59c46fbe4377cd67-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-b6b10862b213be4aa6",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "5a82942218114e6b974b0e12b6d30d39eb68a457198186f99a3ec7eb57d6069b",
+   "originalBytes": 2994,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 1067.0,
+   "originalHeight": 260.0,
+   "renditionSHA256": "5a82942218114e6b974b0e12b6d30d39eb68a457198186f99a3ec7eb57d6069b",
+   "renditionBytes": 2994,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 1067.0,
+   "renditionHeight": 260.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-5a82942218114e6b-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-f7f936fec209205c5a",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "5acdc0bf96ded68f46551281b98c9dd2a96e234830014c018c3858c2e42fa0b4",
+   "originalBytes": 52893,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "f7f82dd45c668789efdc514247561a31e2000a331a9bcd90dd7aa8ea8889a384",
+   "renditionBytes": 1472,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-5acdc0bf96ded68f-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-2f90cf1d2a8acd2d6f",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "5c5bc65f0beac30391adb69ba1233698bd38f2b109f6d0d8752425969ffb8302",
+   "originalBytes": 5784,
+   "originalMime": "image/png",
+   "originalWidth": 340,
+   "originalHeight": 62,
+   "renditionSHA256": "5ba63721656a0b42823ddc52fb8bac4b10a6669b3671ea4e78627583238791ea",
+   "renditionBytes": 1908,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 29,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-5c5bc65f0beac303-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-adf4a84426c4bf9167",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "5cdc95de496e804900284c28c4c4df08bd307607447486030c37e1443fdfa434",
+   "originalBytes": 3236,
+   "originalMime": "image/png",
+   "originalWidth": 180,
+   "originalHeight": 180,
+   "renditionSHA256": "1c5c6d78f9a7af4ac8cd6927aaf55448afb3f468ba0f85a59328b0d3474dbfc6",
+   "renditionBytes": 2852,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-5cdc95de496e8049-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-15edc7cbeefa1b512b",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "5d26485af2cfe810520364c5f6700f82ebb73de8e9b8f182ff0708ed6d5db89b",
+   "originalBytes": 4081,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 568.0,
+   "originalHeight": 66.0,
+   "renditionSHA256": "5d26485af2cfe810520364c5f6700f82ebb73de8e9b8f182ff0708ed6d5db89b",
+   "renditionBytes": 4081,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 568.0,
+   "renditionHeight": 66.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-5d26485af2cfe810-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-015f84e8df82",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "6054dcd030c9f12ef184a3c5bfa011df8d5b03d58358490de5bfa5e0ff2a2d33",
+   "originalBytes": 73668,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "190214db6384beca618aa61fd0fa9718e1d59584049382a5ec6ee22c2949c4f6",
+   "renditionBytes": 1870,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-6054dcd030c9f12e-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-035fe17dc8d1930e4e",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "63bf540c00a73572e84e25df8fc468a26948cef57dcdd8aeab44be4d90d79ab8",
+   "originalBytes": 5936,
+   "originalMime": "image/png",
+   "originalWidth": 640,
+   "originalHeight": 640,
+   "renditionSHA256": "ba47d8307116992e81effcbc583ba5dcaa942ae6bb8e429605a524fa03342985",
+   "renditionBytes": 5754,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-63bf540c00a73572-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-2036d9745b29be24bb",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "658b24fee3f643ef8acec03d72889151c0894e4bcd128532c78be5433de77968",
+   "originalBytes": 9846,
+   "originalMime": "image/png",
+   "originalWidth": 640,
+   "originalHeight": 640,
+   "renditionSHA256": "1ad0050ffb7945f45647f8e22a7ecb1d8df72a360c778ee2e0a870574872a48f",
+   "renditionBytes": 11064,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-658b24fee3f643ef-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-D2c6a4433e83",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "661ff2d9c68e0dc37c4766dbb9b7bfdca8fed36cb56e7c0ac691ce4e5c3ca9b6",
+   "originalBytes": 53613,
+   "originalMime": "image/jpeg",
+   "originalWidth": 400,
+   "originalHeight": 400,
+   "renditionSHA256": "0a7a9ea40f5ef8c58902e62c922cde604e52d8ef21b1f2a2be5b4185dfb5bf1e",
+   "renditionBytes": 3768,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-661ff2d9c68e0dc3-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-f54344a0d2ec50a9cb",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "68979520e6af903213a456bb87c626676357e89124d6964bd886a0d46f9e91ad",
+   "originalBytes": 4529,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 841.89,
+   "originalHeight": 144.97,
+   "renditionSHA256": "68979520e6af903213a456bb87c626676357e89124d6964bd886a0d46f9e91ad",
+   "renditionBytes": 4529,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 841.89,
+   "renditionHeight": 144.97,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-68979520e6af9032-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-2ae8e3db9922",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "69d577599bcf8cd8b0b2dda92afb5b5f21a3cb3fddfc963e5a7a10153c0f1058",
+   "originalBytes": 2332,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 80.0,
+   "originalHeight": 61.07,
+   "renditionSHA256": "69d577599bcf8cd8b0b2dda92afb5b5f21a3cb3fddfc963e5a7a10153c0f1058",
+   "renditionBytes": 2332,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 80.0,
+   "renditionHeight": 61.07,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-69d577599bcf8cd8-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-d244f9e145d9a4c0b9",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "6a4d9d9b034a92da6f05905c9f8e65cdbdada7aa5870813ee51e5cced5788c35",
+   "originalBytes": 1882,
+   "originalMime": "image/png",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "5f65d5292a78275dee1cb7e72f1146762e978a81fa5b715ba838bc75067c9d8c",
+   "renditionBytes": 5938,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-6a4d9d9b034a92da-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-1762ba30547585407b",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "6d3fb27a02ec00446e3b6801d8abbb612a85d87d436f5205dd1ae75199518b0d",
+   "originalBytes": 1719,
+   "originalMime": "image/png",
+   "originalWidth": 320,
+   "originalHeight": 320,
+   "renditionSHA256": "df36025dfa424e6ba8f54dd18de3ce68e9d72763a0137e11f473cf60c7639276",
+   "renditionBytes": 2696,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-6d3fb27a02ec0044-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-Dd0dc8a2a830",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "6ed078c830b1088f63edec47de881ed5a41a21d8b801b8dd5533a82a1b5d5940",
+   "originalBytes": 10065,
+   "originalMime": "image/jpeg",
+   "originalWidth": 290,
+   "originalHeight": 290,
+   "renditionSHA256": "84549a92f425557b92c0a8bfd7dc3e058732429e61345fcd163488c8d4b84149",
+   "renditionBytes": 4164,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-6ed078c830b1088f-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-0e26f370b56256f2c7",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "701ad8d75395f48b43ff26eec546db93be577593144dd02d90eb9b372a99b559",
+   "originalBytes": 8690,
+   "originalMime": "image/png",
+   "originalWidth": 640,
+   "originalHeight": 640,
+   "renditionSHA256": "af76cc03eb8eb4dff8d0b02761bdedc4ea00932d8b55a4027019b6070225b1f8",
+   "renditionBytes": 5638,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-701ad8d75395f48b-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-0a1ee88fe9b5236535",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "73f292ab11786e82b9162eb125a93b0b18ab57ecacb2dc854f194f302c4dd3ed",
+   "originalBytes": 8364,
+   "originalMime": "image/png",
+   "originalWidth": 640,
+   "originalHeight": 640,
+   "renditionSHA256": "bc5d17bbe8de6ead19c5f9d810600c6d0e638249c9353fad7537dd64b9343b80",
+   "renditionBytes": 5648,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-73f292ab11786e82-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-7f532cdb8518e7b06c",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "7495fdf5f707d2ada702cabfb6011e01b21a4f05693713e880ad33d6ab60c427",
+   "originalBytes": 9260,
+   "originalMime": "image/png",
+   "originalWidth": 888,
+   "originalHeight": 181,
+   "renditionSHA256": "30d40f70a6bf49b230a05c83123823741e7805d3275db72d1c4c0b01fe69330a",
+   "renditionBytes": 2112,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 33,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-7495fdf5f707d2ad-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-d2789f905442308bd0",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "75f457eff5f84cec05d26a57197f60f5f2eb88858780640becb59f49c4fba270",
+   "originalBytes": 6187,
+   "originalMime": "image/png",
+   "originalWidth": 160,
+   "originalHeight": 67,
+   "renditionSHA256": "aa9ef307be501dfdf2b4c91375cdee312aef7c764f4ee397b661e879d1147f2b",
+   "renditionBytes": 3572,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 67,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-75f457eff5f84cec-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-a81d9ebad28b7d6224",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "7833d171650de816fecefada3a6bc744bfbbb62eea80b632f710aba3bfdcfc2e",
+   "originalBytes": 34095,
+   "originalMime": "image/png",
+   "originalWidth": 1200,
+   "originalHeight": 628,
+   "renditionSHA256": "683cb3832beff55f094d20400ab41498b941376888e50d1189c05ee996a523a7",
+   "renditionBytes": 2452,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 84,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-7833d171650de816-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-c8cde698c481793476",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "78909b7a170de5a2baa3fb4968bed3ea3c8b841032a82223de31ede9eeb1e22c",
+   "originalBytes": 31464,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 1020.0,
+   "originalHeight": 239.01,
+   "renditionSHA256": "53e082ec9b08b22445a1554c015c40e7cd67a7512d181a3d9b032546eaf07fc8",
+   "renditionBytes": 1114,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 37,
+   "rendition": "rasterised",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-78909b7a170de5a2-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-1a637788c9e469bd4e",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "78d34075a2836ab9946c64cc11a1743dd30378a0fccfad72b01192d8da161d37",
+   "originalBytes": 2827,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 242.0,
+   "originalHeight": 44.0,
+   "renditionSHA256": "78d34075a2836ab9946c64cc11a1743dd30378a0fccfad72b01192d8da161d37",
+   "renditionBytes": 2827,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 242.0,
+   "renditionHeight": 44.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-78d34075a2836ab9-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-0dd0ddccaf41abc1a3",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "7d27b0357ccff5d97417d51ba405fb1da6a96a2c0f5f6e492ba922fb16c22997",
+   "originalBytes": 10563,
+   "originalMime": "image/png",
+   "originalWidth": 957,
+   "originalHeight": 103,
+   "renditionSHA256": "d3f5b3dbe5a73bba6c6af90d5fc2b27942981d8c417a29c3a82cb0bbca2defdc",
+   "renditionBytes": 2152,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 17,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-7d27b0357ccff5d9-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-002212de95e0d9df72",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "7e4af2463e03b25c9394ce2436090583bac831e6f2a5763b4e7ce30940e9fb94",
+   "originalBytes": 34090,
+   "originalMime": "image/png",
+   "originalWidth": 1372,
+   "originalHeight": 1373,
+   "renditionSHA256": "71bff95c64337348c70002bb7ab33c74c86b9a8c0988adfd707be1fed77032f2",
+   "renditionBytes": 1880,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-7e4af2463e03b25c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-76fdf9f745ed191d5c",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "7ec9ce6ca30c2c79d6e1d54a1afd0d561c8ac3b8cfb79edbf0d56885dfd746a1",
+   "originalBytes": 4613,
+   "originalMime": "image/png",
+   "originalWidth": 160,
+   "originalHeight": 62,
+   "renditionSHA256": "ef5ab7a10952f7f37d8f49161471b0496c4a64d785eb064893e0227069b0bf97",
+   "renditionBytes": 2776,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 62,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-7ec9ce6ca30c2c79-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-b6086e6137a8d3b5df",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "801ca79f1b9dfafd9e3f903d6d8b3e322a072a3d6097178609b5052410e3817f",
+   "originalBytes": 4750,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "3af40f97612a0518b901655a3282bbd890fd7fbfac63f411404a534fa0b88eec",
+   "renditionBytes": 2886,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-801ca79f1b9dfafd-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-038750191850488e4a",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "824400f8d7c94dd18b337e85b6b2d30d68baf383addb393ef7b2ee4398069e4f",
+   "originalBytes": 2935,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 250.0,
+   "originalHeight": 102.0,
+   "renditionSHA256": "824400f8d7c94dd18b337e85b6b2d30d68baf383addb393ef7b2ee4398069e4f",
+   "renditionBytes": 2935,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 250.0,
+   "renditionHeight": 102.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-824400f8d7c94dd1-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-Def01c690602",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "824bf3e92d3a77bfdf4ed5fc059359e4e42515146f706997c28909515ccaf92a",
+   "originalBytes": 5611,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "8ae7b8a9d347b79899d8ee6a298aca39ea94cf610605bcade090dbde8ce924c8",
+   "renditionBytes": 3518,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-824bf3e92d3a77bf-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-1fe0ea1554f3f92bec",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "8396f0fce42533312460757fe2ed71965111b29e04b6b8063bddcea802b7da00",
+   "originalBytes": 3865,
+   "originalMime": "image/png",
+   "originalWidth": 400,
+   "originalHeight": 84,
+   "renditionSHA256": "e2fa9931229e7e6e94485585e28bb07fad17ca63b9984586fbfe5050071cd3d5",
+   "renditionBytes": 2472,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 34,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-8396f0fce4253331-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-0c1d6c6faf02",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "850ec17a12a98d1b06cece90e660668de84f274b2439dcde037ab8fe3d0351d5",
+   "originalBytes": 64466,
+   "originalMime": "image/png",
+   "originalWidth": 2760,
+   "originalHeight": 586,
+   "renditionSHA256": "01a318db0b39bbddd65a669f93bb48609c701a9a18ba359ab814581cbad74c3c",
+   "renditionBytes": 5352,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 34,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-850ec17a12a98d1b-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-2ca8fb055500",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "85d802504e867e55d99672d7ed997fddd2376a148b67ca917324515864e88331",
+   "originalBytes": 4751,
+   "originalMime": "image/png",
+   "originalWidth": 640,
+   "originalHeight": 640,
+   "renditionSHA256": "0e4b5b4203e78ff41a0a1da64c089a13aaa32ded559300866930302a42ca1467",
+   "renditionBytes": 2628,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-85d802504e867e55-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-f955f62dab66faeec6",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "86ba2b6ca433e31744dc351853cba5cfd9341c11ef2296a83e7fd5e80ff924fb",
+   "originalBytes": 928,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 91.0,
+   "originalHeight": 35.0,
+   "renditionSHA256": "86ba2b6ca433e31744dc351853cba5cfd9341c11ef2296a83e7fd5e80ff924fb",
+   "renditionBytes": 928,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 91.0,
+   "renditionHeight": 35.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-86ba2b6ca433e317-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-daab26b7c59b56ea1e",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "89aa9caf82869325d1ca345523747950b4b188b2009fba4cddfb0eaab64eea74",
+   "originalBytes": 3932,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 125.0,
+   "originalHeight": 40.0,
+   "renditionSHA256": "89aa9caf82869325d1ca345523747950b4b188b2009fba4cddfb0eaab64eea74",
+   "renditionBytes": 3932,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 125.0,
+   "renditionHeight": 40.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-89aa9caf82869325-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-a584c5d4cb8d8a5fff",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "89f08de7066bc0ee156367d01a666d8f5ec3c9d30383f1a7f9124194c6b059d9",
+   "originalBytes": 4167,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 49.0,
+   "originalHeight": 32.0,
+   "renditionSHA256": "89f08de7066bc0ee156367d01a666d8f5ec3c9d30383f1a7f9124194c6b059d9",
+   "renditionBytes": 4167,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 49.0,
+   "renditionHeight": 32.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-89f08de7066bc0ee-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-b82e2178ecf4d0c585",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "8a5279c39ea38aa7965ca55a89d1477f6cd9b0a8fe99f8fc104ae094723e8414",
+   "originalBytes": 4085,
+   "originalMime": "image/jpeg",
+   "originalWidth": 290,
+   "originalHeight": 290,
+   "renditionSHA256": "b2515304bc6f02a1875f904a7212c143eca2ea630bec819165a80879d4512e69",
+   "renditionBytes": 1436,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-8a5279c39ea38aa7-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-6815f3c300383519de",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "8ac66e4f15a7d4ab5fd9d264bfc2e58be2a87e7f18b5f0c910f88f3a1938b865",
+   "originalBytes": 3607,
+   "originalMime": "image/png",
+   "originalWidth": 254,
+   "originalHeight": 207,
+   "renditionSHA256": "d430f5f0beb909f6b9997fb5868c58b07f670b818a7953129d91f5bcef924419",
+   "renditionBytes": 7060,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 130,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-8ac66e4f15a7d4ab-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-fd5b9807c26f4a61f2",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "8c76402704be859dd08d2c1312571f1b09691ba3c94790512e479be41575cf59",
+   "originalBytes": 78591,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "f7e930f9e3543712d50a1241fb6dccbfda82c9fadaf259d00b354b42e3e0206b",
+   "renditionBytes": 1868,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-8c76402704be859d-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-adb4d0d6cd24f24c63",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "8ec3ef6e16f70788b203c5c3c5335aab62a2da9d09d6b5168958b9702400140f",
+   "originalBytes": 3170,
+   "originalMime": "image/png",
+   "originalWidth": 360,
+   "originalHeight": 54,
+   "renditionSHA256": "791c434c8296ff7b3e597085ea7ffe0d77f1fc3fa75c76874b9febacb75db725",
+   "renditionBytes": 1708,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 24,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-8ec3ef6e16f70788-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-2c14b77ddc9e2b8261",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "8eed945b6016b056f43a1ddbe56e8102280ef2718b75ca93fceed19792000f1c",
+   "originalBytes": 100865,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 960.0,
+   "originalHeight": 269.0,
+   "renditionSHA256": "1b3a78871aa2e1aa3f715c498a10d8af659b8cd6d54ea11ae729319bed681861",
+   "renditionBytes": 3526,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 45,
+   "rendition": "rasterised",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-8eed945b6016b056-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-dac6c7705f4a5ada4b",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "97c4353379ea1efc5cfdaa6d5180d1b91383cbfd4ce241dc822ce8f7d004c171",
+   "originalBytes": 3537,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "cbc92249e93657d887d91411ee1aa4a99f272df0d73183a81e4a5c93cd80736e",
+   "renditionBytes": 1556,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-97c4353379ea1efc-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-4dd5c2e811e414e475",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "97d429a097b6b18c80c5e9ad5e2aa888a5e6bf60eecb0b159dd75c7d98d7e0ea",
+   "originalBytes": 17695,
+   "originalMime": "image/png",
+   "originalWidth": 842,
+   "originalHeight": 595,
+   "renditionSHA256": "bfd07a885390e40ce34b196d53e696d4a62717369824baa9a6837e066e49eda0",
+   "renditionBytes": 3908,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 113,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-97d429a097b6b18c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-39d3645565c91a6d32",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "99ee2026348a5d4d706a4ff5d407377deee5c1a8f1bce33cb8e39600cbf3c634",
+   "originalBytes": 18438,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 912.8,
+   "originalHeight": 50.2,
+   "renditionSHA256": "99ee2026348a5d4d706a4ff5d407377deee5c1a8f1bce33cb8e39600cbf3c634",
+   "renditionBytes": 18438,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 912.8,
+   "renditionHeight": 50.2,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-99ee2026348a5d4d-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-19f69dca423bacd969",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "9a3cc1af5dd3424950333c7100f5fd3f3ebd81d44fa93d46c62d662f2bf6b6c4",
+   "originalBytes": 16224,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 500.0,
+   "originalHeight": 180.0,
+   "renditionSHA256": "9a3cc1af5dd3424950333c7100f5fd3f3ebd81d44fa93d46c62d662f2bf6b6c4",
+   "renditionBytes": 16224,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 500.0,
+   "renditionHeight": 180.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-9a3cc1af5dd34249-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-c962a5ceeaa95831e8",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "9a5584fd539de0f28c9ae1f839e3ce1a3d275348fdb847f8c2084c35024c851f",
+   "originalBytes": 2990,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 77.0,
+   "originalHeight": 32.0,
+   "renditionSHA256": "9a5584fd539de0f28c9ae1f839e3ce1a3d275348fdb847f8c2084c35024c851f",
+   "renditionBytes": 2990,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 77.0,
+   "renditionHeight": 32.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-9a5584fd539de0f2-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-318d297e7555b952fd",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "9aee1a6fd85b5e9cc32e9f313775afe4067422235dadda6ee23a6bb8ecc2d97a",
+   "originalBytes": 2872,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 48.0,
+   "originalHeight": 48.0,
+   "renditionSHA256": "9aee1a6fd85b5e9cc32e9f313775afe4067422235dadda6ee23a6bb8ecc2d97a",
+   "renditionBytes": 2872,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 48.0,
+   "renditionHeight": 48.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-9aee1a6fd85b5e9c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-0681c0b3731722d08f",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "9d9761e34c386388c7c3ae035e95f537e3657e92e22f91c4b9ea5e3b0aa88a19",
+   "originalBytes": 1603,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "b5bbbd129bd9952eb486a29879ac36965ba96b80251e832f567c7bb1b1e19921",
+   "renditionBytes": 788,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-9d9761e34c386388-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-50ac92955b484e5df3",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "a5c0be582e2ce51017f416c26f603d9095597872eaa1192aae47d6509cb10471",
+   "originalBytes": 2732,
+   "originalMime": "image/jpeg",
+   "originalWidth": 150,
+   "originalHeight": 150,
+   "renditionSHA256": "1c79ded871a408a95370d2e4e8e3213ac556784e8b53875e5112e09ba54829df",
+   "renditionBytes": 1154,
+   "renditionMime": "image/webp",
+   "renditionWidth": 150,
+   "renditionHeight": 150,
+   "rendition": "reencoded",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-a5c0be582e2ce510-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-283128acef14943c12",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "a7846dd0572e317c1fb01a829741bb66704153be9173d3e2fa59e8a3e0a08ca3",
+   "originalBytes": 4968,
+   "originalMime": "image/png",
+   "originalWidth": 145,
+   "originalHeight": 96,
+   "renditionSHA256": "600527c9a6713bc7960b83b484568572a1b8f1d6c4b039e6b8ceb943bd0f2ca3",
+   "renditionBytes": 3638,
+   "renditionMime": "image/webp",
+   "renditionWidth": 145,
+   "renditionHeight": 96,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-a7846dd0572e317c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-b9b03c81e0ddb84388",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "a85e34234db4aef2789aca7e40bb3a48036b8e0a03dff6d5af68a6a646fe788e",
+   "originalBytes": 3962,
+   "originalMime": "image/webp",
+   "originalWidth": 300,
+   "originalHeight": 126,
+   "renditionSHA256": "bb1588358173eb10c3c1d6b58c89557bd4f2ad1f2c0571e403888d65ad938e0c",
+   "renditionBytes": 2260,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 67,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-a85e34234db4aef2-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-bd2f674bdc4aba054a",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "ac7fe509ca9a195ff04d485538e03c1798a701d5136f414271ce3cd8379a503b",
+   "originalBytes": 5879,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 615.76,
+   "originalHeight": 257.48,
+   "renditionSHA256": "ac7fe509ca9a195ff04d485538e03c1798a701d5136f414271ce3cd8379a503b",
+   "renditionBytes": 5879,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 615.76,
+   "renditionHeight": 257.48,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-ac7fe509ca9a195f-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-247c3845d1f5",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "afa9f8225ba854f98bacaea7100226357e75c362e54e2e67832b8ee640a40c3f",
+   "originalBytes": 106459,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "f9b65d2c3aba13ac7df19578574f9bbab51d1a1178f9d4d749ec8c0d3ec0dd85",
+   "renditionBytes": 2212,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-afa9f8225ba854f9-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-52c6c0af1b713c8d8b",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b0500ad0d4db6f43f2d61ef48f44c572fe371b0ec9bd42c2267c83b950a853e9",
+   "originalBytes": 7268,
+   "originalMime": "image/png",
+   "originalWidth": 640,
+   "originalHeight": 640,
+   "renditionSHA256": "859669df091c17c2e18465e3c574270849f47cc1fc5719efdd10b0039744ed7f",
+   "renditionBytes": 3996,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-b0500ad0d4db6f43-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-161c099bd0b9a42600",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b079037eedace6d4f75273183f1bfdb3ee7eee84a0866ed1311703fe18137c34",
+   "originalBytes": 10792,
+   "originalMime": "image/png",
+   "originalWidth": 400,
+   "originalHeight": 82,
+   "renditionSHA256": "0b25e5bcfd1f24509f5ddbb641353b1efcfede86af1821def3bc6ee81123a65e",
+   "renditionBytes": 2260,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 33,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-b079037eedace6d4-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-459206f7fe6c9ddeb8",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b1edc1158d52cbdb16dea5d823f75480c994ea1eaf8d3208bb8b0341970ecf3d",
+   "originalBytes": 5588,
+   "originalMime": "image/png",
+   "originalWidth": 237,
+   "originalHeight": 130,
+   "renditionSHA256": "76be99b9eec1ebf1712059be540e84fc86a0b344ee40bde09a163999fdfa44de",
+   "renditionBytes": 8624,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 88,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-b1edc1158d52cbdb-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-0fd6bce47971a0787e",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b2ed347484f5444a962e2cfc707a32cb25fa1e5e614fc12b4824aa6fb50411d7",
+   "originalBytes": 17156,
+   "originalMime": "image/png",
+   "originalWidth": 924,
+   "originalHeight": 177,
+   "renditionSHA256": "d416c6bf71355397064a0b436c7aa86084075ff351b282190507cda25584c28f",
+   "renditionBytes": 1258,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 31,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-b2ed347484f5444a-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-a22ef86a59a0ad9d04",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b3092bf85d4762986899677cec17777287717df57d00d09f628bab8a369f8dd4",
+   "originalBytes": 4168,
+   "originalMime": "image/png",
+   "originalWidth": 640,
+   "originalHeight": 640,
+   "renditionSHA256": "51a8b97e48ffea0a15195bbbcc5ab0dd3f1be8c3f187a544ff0c78afeec1094a",
+   "renditionBytes": 2886,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-b3092bf85d476298-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-5603e95c95e6847004",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b33430c5e448f103878b274f2ccaa31d4a936b0433e067e14768d59577f28a16",
+   "originalBytes": 8588,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 360.0,
+   "originalHeight": 198.0,
+   "renditionSHA256": "b33430c5e448f103878b274f2ccaa31d4a936b0433e067e14768d59577f28a16",
+   "renditionBytes": 8588,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 360.0,
+   "renditionHeight": 198.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-b33430c5e448f103-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-f83cff8066af378d59",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b460c6a1ea53286118913ab961cdbac1ffcf81223f63095b91c0e672fcd91745",
+   "originalBytes": 3748,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 211.0,
+   "originalHeight": 26.0,
+   "renditionSHA256": "b460c6a1ea53286118913ab961cdbac1ffcf81223f63095b91c0e672fcd91745",
+   "renditionBytes": 3748,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 211.0,
+   "renditionHeight": 26.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-b460c6a1ea532861-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "register_dark_surface"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-c8c54f57efed33a0f7",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b68b6d4ff98d64988cc03f094f727676c2ce797d55525c9fed7facf3b8f2f6af",
+   "originalBytes": 84133,
+   "originalMime": "image/png",
+   "originalWidth": 1904,
+   "originalHeight": 776,
+   "renditionSHA256": "7dd1114bd13b6f55e3933a370db2337b7ef8f97337a778437a7aae9390450338",
+   "renditionBytes": 4272,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 65,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-b68b6d4ff98d6498-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-02fb25f564a9f2e4e7",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b712dfb1e1634f211d40ab7d10f34e0dfe597ed742b7d2da02bfa9689f50880f",
+   "originalBytes": 10742,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 98.0,
+   "originalHeight": 107.0,
+   "renditionSHA256": "b712dfb1e1634f211d40ab7d10f34e0dfe597ed742b7d2da02bfa9689f50880f",
+   "renditionBytes": 10742,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 98.0,
+   "renditionHeight": 107.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-b712dfb1e1634f21-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-ab624729c57cc212c1",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b7176918608dcd9e311cee7dc9903e7f320dc9ca24e4bc7bc7120c9a4e1c08ad",
+   "originalBytes": 6019,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 184.97,
+   "originalHeight": 24.83,
+   "renditionSHA256": "b7176918608dcd9e311cee7dc9903e7f320dc9ca24e4bc7bc7120c9a4e1c08ad",
+   "renditionBytes": 6019,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 184.97,
+   "renditionHeight": 24.83,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-b7176918608dcd9e-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "register_dark_surface"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-1012cd2cd2dd9dfa65",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b8447d0ea869e09c2bbd721b4e76e3c7cafe071b1ac0d751d02a7add0af528a3",
+   "originalBytes": 3287,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 121.0,
+   "originalHeight": 40.0,
+   "renditionSHA256": "b8447d0ea869e09c2bbd721b4e76e3c7cafe071b1ac0d751d02a7add0af528a3",
+   "renditionBytes": 3287,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 121.0,
+   "renditionHeight": 40.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-b8447d0ea869e09c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-020",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b898a102ad2aea7d3d9ef67c8d97738a0198f29f5e189c142a50b5fd475d5049",
+   "originalBytes": 7580,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "cf9bd1eeec92358a0f744ace5e3307a8bea37a8e4599748021ba95d9e0e3a32a",
+   "renditionBytes": 5566,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-b898a102ad2aea7d-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-1674722501fb14bc61",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b95518d098104a85b42284ed8779ea7a578db661069978ff83607ffa1026e189",
+   "originalBytes": 3049,
+   "originalMime": "image/png",
+   "originalWidth": 234,
+   "originalHeight": 216,
+   "renditionSHA256": "1a0dcfffd4d1945f213d662684e479ba4edae14de2cca32f18022f518e1e9788",
+   "renditionBytes": 3484,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 148,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-b95518d098104a85-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-4a8078f813ee4b3a99",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b98360d3c6d6941583799a333f43ce960697b70948a0c197f1b28a326e8fc96c",
+   "originalBytes": 5193,
+   "originalMime": "image/jpeg",
+   "originalWidth": 320,
+   "originalHeight": 320,
+   "renditionSHA256": "fcc6b0959b629fb7ea27d9a19893c5cabca57172389bc96bfcee9436da1734ce",
+   "renditionBytes": 1366,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-b98360d3c6d69415-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-bce57da92c97da3913",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "b9a12b4b1af7925c9ab1683110f9d0d2d6244f9f66bbbc075dd1983c6784a2b5",
+   "originalBytes": 850,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 81.72,
+   "originalHeight": 94.86,
+   "renditionSHA256": "b9a12b4b1af7925c9ab1683110f9d0d2d6244f9f66bbbc075dd1983c6784a2b5",
+   "renditionBytes": 850,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 81.72,
+   "renditionHeight": 94.86,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-b9a12b4b1af7925c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-7104cae00d98f78ce5",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "baee2fa6bc12ce2c0c8906af182a4a7dbdf5a74ed3909ca56758054baa1799b9",
+   "originalBytes": 3876,
+   "originalMime": "image/png",
+   "originalWidth": 500,
+   "originalHeight": 500,
+   "renditionSHA256": "98fc364b8e0d58a7efb4909dce60e4305be8f2a14eac5d1a5436d1daa0ef77ee",
+   "renditionBytes": 1858,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-baee2fa6bc12ce2c-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-19b20f0c280af98ae1",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "bc225149b0730bc5ac813c01d0cdf2848530363a93d1f824ca319aa5593a5d71",
+   "originalBytes": 6395,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "62f5fb6126d2e640809aae8e7805eb0dba0feecc8410890a917e2a2de90be8bc",
+   "renditionBytes": 3588,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-bc225149b0730bc5-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-0fe1f642879bb015e4",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "bcb9075595efdba9e39058cd7b5d4e7b55889eabe3b702d2e5e190e74863bf41",
+   "originalBytes": 14104,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 434.0,
+   "originalHeight": 100.0,
+   "renditionSHA256": "bcb9075595efdba9e39058cd7b5d4e7b55889eabe3b702d2e5e190e74863bf41",
+   "renditionBytes": 14104,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 434.0,
+   "renditionHeight": 100.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-bcb9075595efdba9-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-9ec60d3996de090912",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "c07295e9fc3dbd495602a3a4c869db7d6bc21cd0a011187997ad2afe2a406f81",
+   "originalBytes": 1703,
+   "originalMime": "image/png",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "140307ab216bcc93328e389c13c510f6f0966c326907f359835f9f4aba1929b1",
+   "renditionBytes": 2006,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-c07295e9fc3dbd49-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-aff27ec83a4831e2f4",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "c34cf0de72fa179e0c3781b52378a6ae1a814cbfeefac3b8b4cd796595510c30",
+   "originalBytes": 4354,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 173.0,
+   "originalHeight": 20.0,
+   "renditionSHA256": "c34cf0de72fa179e0c3781b52378a6ae1a814cbfeefac3b8b4cd796595510c30",
+   "renditionBytes": 4354,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 173.0,
+   "renditionHeight": 20.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-c34cf0de72fa179e-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-9c88ccfb5d95ba299c",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "c62aaadd46cb0921d19d22298f2bc94a549674a65189b6a102cffcefb9de4084",
+   "originalBytes": 4996,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "ccd45541decc54d8fd77b369533557c8898fd3e1024200dabe0917a04d522591",
+   "renditionBytes": 3082,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-c62aaadd46cb0921-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-db3fcf80c41c371ba1",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "c62c603937bf0566641aa89f10f228cad56ac0fb2a9bdb59a402151d1c2d75bc",
+   "originalBytes": 1059,
+   "originalMime": "image/png",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "344cf15e9f44ef4068e5ee01b6dbcd881ce6b03347f836d7403f41786bc8f0bc",
+   "renditionBytes": 1734,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-c62c603937bf0566-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-0a9b99a3d146c171a2",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "c78bf060ceedec66865d76f91feda7a98714df461e18179f91cc3110ab541694",
+   "originalBytes": 6105,
+   "originalMime": "image/jpeg",
+   "originalWidth": 290,
+   "originalHeight": 290,
+   "renditionSHA256": "c586e467de8c949fa08e5a98b39554e16a11134a20273cef822de13b48fb60df",
+   "renditionBytes": 2674,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-c78bf060ceedec66-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-f0c08478649b54ae69",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "c86101576b346a0cf4142f8d611959c27d0eeb7747b745a574970769e6c39d6b",
+   "originalBytes": 7229,
+   "originalMime": "image/jpeg",
+   "originalWidth": 290,
+   "originalHeight": 290,
+   "renditionSHA256": "50ef14ff7fe5d7b676bc5d0c14314923ea40a80b281a26e86e24dc6d67249448",
+   "renditionBytes": 2498,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-c86101576b346a0c-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-63ecb0ebfd1a73b29e",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "c9209547bbe8908684425953e628add806173ed7c6f825e9ee3830c35cea85ff",
+   "originalBytes": 5931,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 120.0,
+   "originalHeight": 17.0,
+   "renditionSHA256": "c9209547bbe8908684425953e628add806173ed7c6f825e9ee3830c35cea85ff",
+   "renditionBytes": 5931,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 120.0,
+   "renditionHeight": 17.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-c9209547bbe89086-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-5d88f45050c26f7cd3",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "ca1a73ffda34cd0978d6be705edd9e585f161ca76e7e71ded38c3699cae2297c",
+   "originalBytes": 9759,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 143.0,
+   "originalHeight": 26.0,
+   "renditionSHA256": "ca1a73ffda34cd0978d6be705edd9e585f161ca76e7e71ded38c3699cae2297c",
+   "renditionBytes": 9759,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 143.0,
+   "renditionHeight": 26.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-ca1a73ffda34cd09-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-03a86f039d4f",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "cd480f690735be5695fc89c1991b50fdf060fdfa5b6f484af5d3d54d6d7370f1",
+   "originalBytes": 2846,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "cdce640ee2803caec80b4420f198a0c8aeadb3bafb63307a43c298499079be7b",
+   "renditionBytes": 1194,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-cd480f690735be56-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-c512ca0c5c1e71be19",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "cfb229b4f54b02e8404a506b4edc48406fd3deaef29b10ecc1ffa868eeec3056",
+   "originalBytes": 8717,
+   "originalMime": "image/png",
+   "originalWidth": 584,
+   "originalHeight": 167,
+   "renditionSHA256": "58af57026ba8d204350eb244da19f202471e424b2049c050bf209dcf37208a45",
+   "renditionBytes": 2772,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 46,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-cfb229b4f54b02e8-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-ed671018dfa552e4a4",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "cfda4b894201630058c4bc81926f05bfb412448504637643a4ab36d4a7a442e8",
+   "originalBytes": 51475,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "175fe715c916d7daf9930465115c14a1a851fca4b8a3add1dd2a9a0e05248b94",
+   "renditionBytes": 1126,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-cfda4b8942016300-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-3df3c6f87eb6f80559",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "d1ceb59c5877182f46588b8b138cf47aca597ab6314ed8a9e40b2f0cea916343",
+   "originalBytes": 4147,
+   "originalMime": "image/png",
+   "originalWidth": 240,
+   "originalHeight": 20,
+   "renditionSHA256": "300a5ca1092511a37e0b1aa5b84f905546f6089c6d0a1453caf84ce2bc285b2f",
+   "renditionBytes": 1506,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 13,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-d1ceb59c5877182f-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-24ef0281e0bed267a3",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "d253bc731f99862f380689b1948f009b58113c4dbef632bc0582706aef8c6abf",
+   "originalBytes": 7241,
+   "originalMime": "image/jpeg",
+   "originalWidth": 290,
+   "originalHeight": 290,
+   "renditionSHA256": "1f6b6a0d6340c6ca86a1a887466bb78d03f8df1172d2fe41a0ce08c26ab7167c",
+   "renditionBytes": 2814,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-d253bc731f99862f-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-bbedc1f8d18378d42f",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "d5ec72510a5f302f1691eaaa2422135960d3236daf52785dab419a0d438c4dfb",
+   "originalBytes": 12336,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 126.0,
+   "originalHeight": 21.0,
+   "renditionSHA256": "d5ec72510a5f302f1691eaaa2422135960d3236daf52785dab419a0d438c4dfb",
+   "renditionBytes": 12336,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 126.0,
+   "renditionHeight": 21.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-d5ec72510a5f302f-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-746732b216242ee6cc",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "d6e9afe8d16164dd187ff034d9643273cc87d729b3605122a9d36bbb247fdb6e",
+   "originalBytes": 5837,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 160.0,
+   "originalHeight": 15.0,
+   "renditionSHA256": "d6e9afe8d16164dd187ff034d9643273cc87d729b3605122a9d36bbb247fdb6e",
+   "renditionBytes": 5837,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 160.0,
+   "renditionHeight": 15.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-d6e9afe8d16164dd-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-b97ce5913c66",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "da6eab0b8fc5b764bfac3d0146e1e19f658061dd16e333c78e05cb813df99e95",
+   "originalBytes": 2917,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 928.0,
+   "originalHeight": 183.0,
+   "renditionSHA256": "da6eab0b8fc5b764bfac3d0146e1e19f658061dd16e333c78e05cb813df99e95",
+   "renditionBytes": 2917,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 928.0,
+   "renditionHeight": 183.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-da6eab0b8fc5b764-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-e967e07ca1f6d3d35f",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "dc87ba8a97351e00377600bbf9714341b9dfdc938a927485e24c2e0cdde39dc5",
+   "originalBytes": 9401,
+   "originalMime": "image/png",
+   "originalWidth": 1549,
+   "originalHeight": 100,
+   "renditionSHA256": "d811bc7a0497a8bfb7169d4c07a49869b09afa45d79fdd5d491126229d53c311",
+   "renditionBytes": 1768,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 10,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-dc87ba8a97351e00-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-87a8a18424112c9ee6",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "dca659a55c2b4e7520356d7b1024addf43ffeb27f78d2ebab08c585dbf9558ac",
+   "originalBytes": 5174,
+   "originalMime": "image/png",
+   "originalWidth": 640,
+   "originalHeight": 640,
+   "renditionSHA256": "b8d734e7e787a6de33a4d1a8fed95d37c4840efa711a8b23e6df98f3987cdd12",
+   "renditionBytes": 3118,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-dca659a55c2b4e75-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-72cbb700403b7768d3",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "dd6cd0299072ede04d58f77bc3a89b91e6465178b89ee1ef6137c8540eed905a",
+   "originalBytes": 85339,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "e4d1e698c2760019ff75fbb95b213789964d7208681b94cef5c3a9253b12e8ee",
+   "renditionBytes": 2794,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-dd6cd0299072ede0-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-019",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e0c88795320152d7769cea9d2f9a6f473deafaf1f489ecb487ebb246f9f27043",
+   "originalBytes": 4170,
+   "originalMime": "image/jpeg",
+   "originalWidth": 290,
+   "originalHeight": 290,
+   "renditionSHA256": "210d08102203d3c8a383f7b6beaa9020a794e0549506b54456f9928104c18523",
+   "renditionBytes": 1276,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-e0c88795320152d7-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-eb108a6bbdaf145d08",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e47e1189d6928d45c575a87a116ad92aa837cd8bfd428a4d148aafd8acfb80ed",
+   "originalBytes": 47645,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "2f7de24b7fdb6468bf2674d3542f8f2800b3679b0008d35803514c761ca45b67",
+   "renditionBytes": 1056,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-e47e1189d6928d45-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-f0b7fd0b66a1619eb5",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e49f35694f6546737aac5525a6de27ac755a04d1ec5d0ac5ad9f06cd31dfaab9",
+   "originalBytes": 20707,
+   "originalMime": "image/jpeg",
+   "originalWidth": 640,
+   "originalHeight": 640,
+   "renditionSHA256": "9e84bc641c69ffc0f74e8f13268be8ed216044e2566739122ba61e1efda3e085",
+   "renditionBytes": 1154,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-e49f35694f654673-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-a8206edc1f73fa9627",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e520eb3d0cdc73186ec4aad446de45fc021d7fe9ef43f6494dc13098fd204539",
+   "originalBytes": 1320,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 160.0,
+   "originalHeight": 164.0,
+   "renditionSHA256": "e520eb3d0cdc73186ec4aad446de45fc021d7fe9ef43f6494dc13098fd204539",
+   "renditionBytes": 1320,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 160.0,
+   "renditionHeight": 164.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-e520eb3d0cdc7318-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-a5e7c002443743c583",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e5265172be4bd543a15d5dc45995fbaaae314e64400a1104f7b643af3655aca6",
+   "originalBytes": 5868,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 510.2,
+   "originalHeight": 198.4,
+   "renditionSHA256": "e5265172be4bd543a15d5dc45995fbaaae314e64400a1104f7b643af3655aca6",
+   "renditionBytes": 5868,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 510.2,
+   "renditionHeight": 198.4,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-e5265172be4bd543-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-5539814576f84ef8fa",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e575727c1825ac4ced7b24edeb5a158e25f89910500088fe6b7b3b61c9ff6303",
+   "originalBytes": 12783,
+   "originalMime": "image/jpeg",
+   "originalWidth": 960,
+   "originalHeight": 960,
+   "renditionSHA256": "7c35ffa1b3b1d40a867ecbae2605982651131b455e656831e8112ebdf7342270",
+   "renditionBytes": 1140,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-e575727c1825ac4c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-fd8ab9a813a9d62aad",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e57aa2ad7bc278a24d6aa313c4480735aef45da4a90a3fbef9f624caab7b798d",
+   "originalBytes": 54203,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "87ad23ac7bc95dcd03bc7b3d8b9f43698056fa69b7ca705d610034cca6604539",
+   "renditionBytes": 1278,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-e57aa2ad7bc278a2-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-062",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e7d4abd150c44884cc5362a107d415e731378af5736cef7b62058c8050e65188",
+   "originalBytes": 2261,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "f6f59acfc85085856d2e48ee60cf085bdfbd304acc3352e4322f00c2597b94f6",
+   "renditionBytes": 1204,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-e7d4abd150c44884-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-9595b39e1f2b8a3cff",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e86d6b44f2f925bd74a7f1cf701fe1775325de7c0ca3b7cf0715c8aedbaa785b",
+   "originalBytes": 3093,
+   "originalMime": "image/png",
+   "originalWidth": 300,
+   "originalHeight": 69,
+   "renditionSHA256": "fe5b9bfb45aedd7e11d4c642a5c081501b70d8ea90987868f215cf8ea56ee056",
+   "renditionBytes": 4584,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 37,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-e86d6b44f2f925bd-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-e9b3da4215590b6b36",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e96caa38f137039c99f072e4bcd28f992b5b05aa48599517b397788e4c7e8c7c",
+   "originalBytes": 4348,
+   "originalMime": "image/png",
+   "originalWidth": 150,
+   "originalHeight": 30,
+   "renditionSHA256": "5b85a9560c28202ba6c40758440aceeab4bda481cfb286071035792cafbe2b51",
+   "renditionBytes": 2528,
+   "renditionMime": "image/webp",
+   "renditionWidth": 150,
+   "renditionHeight": 30,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-e96caa38f137039c-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "register_dark_surface"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-db750d1f6e9a88b422",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e998d5eef70ba1605a2ddee34faae9a428bc99c75fa7a7b2b2add7f008a576c4",
+   "originalBytes": 69941,
+   "originalMime": "image/png",
+   "originalWidth": 3485,
+   "originalHeight": 3484,
+   "renditionSHA256": "5f7fd49747b8ea37d90727e8577343f462089d3da98508fbdaf05deaf3143c14",
+   "renditionBytes": 1564,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-e998d5eef70ba160-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-ea682f2addfc",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "eb446a31e040c209a51046e6ef0b137559eb1da503b3938c062c7c54842244aa",
+   "originalBytes": 2602,
+   "originalMime": "image/png",
+   "originalWidth": 181,
+   "originalHeight": 180,
+   "renditionSHA256": "548ed66ba56e88ca4694a13d477f006f420ab4ae4ba57d75e0f55dc421a1937c",
+   "renditionBytes": 3594,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 159,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-eb446a31e040c209-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-SP-080",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "eba8e5a45ab20a38028882c7e28f6f5bd21dae635391c01bcd4ef20b2d5a1ef0",
+   "originalBytes": 2200,
+   "originalMime": "image/png",
+   "originalWidth": 225,
+   "originalHeight": 225,
+   "renditionSHA256": "e495269fe31fc070d5b4f2bfd1a5770d46f4c3396f272a856d96b207b8674c94",
+   "renditionBytes": 4638,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-eba8e5a45ab20a38-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-9201e912149a5a413b",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "ec2b683dcd41d5ca68c495693e85790414d9ae0de890692a8a1781c364d9e8c8",
+   "originalBytes": 35102,
+   "originalMime": "image/jpeg",
+   "originalWidth": 1200,
+   "originalHeight": 310,
+   "renditionSHA256": "50bcab1e880885dbd079db76f9c0296260c23d88ac6f52be80bdb03c73bd67b9",
+   "renditionBytes": 2392,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 41,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-ec2b683dcd41d5ca-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-249164cf9d433ea09c",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "edc9ae4c80217b4bb446670e99455392fcbbcf29b432bf8965e4fbc3472cbaef",
+   "originalBytes": 2413,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 487.0,
+   "originalHeight": 125.0,
+   "renditionSHA256": "edc9ae4c80217b4bb446670e99455392fcbbcf29b432bf8965e4fbc3472cbaef",
+   "renditionBytes": 2413,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 487.0,
+   "renditionHeight": 125.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-edc9ae4c80217b4b-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-4c9886c62396330830",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f10fa0ad7692ab01eb1639372746b6651e1c41867f6522c3a15ac2674dc9bcc9",
+   "originalBytes": 8687,
+   "originalMime": "image/png",
+   "originalWidth": 640,
+   "originalHeight": 640,
+   "renditionSHA256": "a90e10d63b4a72fc0d825c6fa0d643467966be4a328737a64403e04be643814a",
+   "renditionBytes": 7614,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-f10fa0ad7692ab01-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-2532b11befdf3cac5e",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f67bd3c59905a459db19cd62ab17100bbf7c03461c162267d1dcc73bcf72bb8c",
+   "originalBytes": 37772,
+   "originalMime": "image/png",
+   "originalWidth": 1200,
+   "originalHeight": 220,
+   "renditionSHA256": "80cae659f834b21de76ef159cb95a61f94568cd0911d03102928769aa1f0bf15",
+   "renditionBytes": 2684,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 29,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-f67bd3c59905a459-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-04867316253482f274",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f70e2b8351d51caecaba869756d16a8c4763ff12e18573d0196839d3c024ef49",
+   "originalBytes": 5723,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 96.02,
+   "originalHeight": 43.0,
+   "renditionSHA256": "f70e2b8351d51caecaba869756d16a8c4763ff12e18573d0196839d3c024ef49",
+   "renditionBytes": 5723,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 96.02,
+   "renditionHeight": 43.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-f70e2b8351d51cae-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-5061c990f84e68efcb",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f83026d0e668c2076da5b886aafc8152314aa0d9593491799fd739c55357d09f",
+   "originalBytes": 4767,
+   "originalMime": "image/png",
+   "originalWidth": 337,
+   "originalHeight": 47,
+   "renditionSHA256": "9b2d44b58769d4d6eae0a5d8ae864f73c663c725967b830f80e17daf47fe4983",
+   "renditionBytes": 2770,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 22,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-f83026d0e668c207-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-ab203b60a65f0c9a68",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f83eb6e1a0a6da5210d520486592d0b7390343f8bb68af3f6d448baaa0c5d81c",
+   "originalBytes": 33049,
+   "originalMime": "image/jpeg",
+   "originalWidth": 1149,
+   "originalHeight": 812,
+   "renditionSHA256": "2c581568351a6ee081e5f5935ddf9ced83da6b6eeaf29232e74818d47aaa9477",
+   "renditionBytes": 2562,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 113,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-f83eb6e1a0a6da52-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-395d867227de93983d",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f85de403c1864cb5d6397b03a7f41bbadd5382b618aeaa52f993cc8b78d8a984",
+   "originalBytes": 16502,
+   "originalMime": "image/png",
+   "originalWidth": 300,
+   "originalHeight": 111,
+   "renditionSHA256": "9648b812ead96efb557db0f3c2e384c39de1295b6fb94a340931cc00e4963cc1",
+   "renditionBytes": 4112,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 59,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-f85de403c1864cb5-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-60f51d969903e3d8f1",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f8c5d45787a77f072fbaf1a2f23add703d9ebdd813ce81b533d94b0ec86ea975",
+   "originalBytes": 24875,
+   "originalMime": "image/jpeg",
+   "originalWidth": 960,
+   "originalHeight": 960,
+   "renditionSHA256": "dacac81e0cbef3c4fc8f183f05c665a8096ccef5d75db3f94b67100f973a83c2",
+   "renditionBytes": 1594,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-f8c5d45787a77f07-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-67627795bbc4",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f99885659a56727f30aa156009940873ccbd236d07a1d8c6d4645256d8596d18",
+   "originalBytes": 5394,
+   "originalMime": "image/jpeg",
+   "originalWidth": 200,
+   "originalHeight": 200,
+   "renditionSHA256": "01e0076f7c7f0d6f8e03b6ef4651fdc9494664cbe46d22bf32cea0cb9b17df5b",
+   "renditionBytes": 3652,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-f99885659a56727f-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-c933814b17427a97e3",
+     "role": "brand_other_source"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "fa1519ee9d0b648538168ab42fc083407e9fa94c6bab6fc845698f5a7e0ca5d9",
+   "originalBytes": 2897,
+   "originalMime": "image/png",
+   "originalWidth": 208,
+   "originalHeight": 35,
+   "renditionSHA256": "a0d868865df315f43af09c6aa70a882c0769d348e776a09a848c92309a0557e2",
+   "renditionBytes": 2908,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 27,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-fa1519ee9d0b6485-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-e3d6d3438166a54b93",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "fb5b0a0b8c85837f569e5c39d3e568715d6371464245fcc58d9ad690125c9bb6",
+   "originalBytes": 2224,
+   "originalMime": "image/png",
+   "originalWidth": 52,
+   "originalHeight": 50,
+   "renditionSHA256": "e07ce53e0c452c38241cf37635e9f28ab850c89d5f25477d91b7e7460dee6848",
+   "renditionBytes": 550,
+   "renditionMime": "image/webp",
+   "renditionWidth": 52,
+   "renditionHeight": 50,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-fb5b0a0b8c85837f-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-3cfd1bdeb5a75bb4e4",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "fb7d628ab34ad102a99db01c95c0326176417bb9409ca7dbbf9108cf98103b79",
+   "originalBytes": 60475,
+   "originalMime": "image/jpeg",
+   "originalWidth": 800,
+   "originalHeight": 800,
+   "renditionSHA256": "e2dde12767c7b657597918c7098ac33b9e129915bdff3d0b6398f4e2d0d4f341",
+   "renditionBytes": 1682,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-fb7d628ab34ad102-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-AP-310b30da424bd99bb6",
+     "role": "brand"
+    }
+   ]
+  }
+ ],
+ "notShown": [
+  {
+   "id": "BR-AP-de6baebd559cb0b4b1",
+   "reason": "no_file_in_register",
+   "status": "ยังหาไฟล์ที่เหมาะสมไม่พบ"
+  },
+  {
+   "id": "BR-AP-a29c5c8f35f76b4bc2",
+   "reason": "no_file_in_register",
+   "status": "ยังหาไฟล์ที่เหมาะสมไม่พบ"
+  },
+  {
+   "id": "BR-AP-520d53cbbc5a836469",
+   "reason": "identity_not_settled",
+   "status": "ต้องยืนยันตัวตนก่อนจับคู่"
+  },
+  {
+   "id": "BR-AP-07ba8c4356f3b3ba43",
+   "reason": "identity_not_settled",
+   "status": "ต้องยืนยันตัวตนก่อนจับคู่"
+  },
+  {
+   "id": "BR-AP-92edc1fe5a69e77cb448",
+   "reason": "no_file_in_register",
+   "status": "ยังไม่ได้เก็บ"
+  },
+  {
+   "id": "BR-AP-2b476b3a14a7d907ab30",
+   "reason": "no_file_in_register",
+   "status": "ยังไม่ได้เก็บ"
+  },
+  {
+   "id": "BR-AP-28faef741f20658be808",
+   "reason": "no_file_in_register",
+   "status": "ยังไม่ได้เก็บ"
+  },
+  {
+   "id": "BR-AP-ef4b6b0b2d308d6b56c9",
+   "reason": "no_file_in_register",
+   "status": "ยังไม่ได้เก็บ"
+  }
+ ]
+}
