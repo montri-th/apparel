@@ -13,6 +13,19 @@
   "store": "outlet_id",
   "brand": "brand_id"
  },
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
+ "sameOutletLinks": {
+  "register": "CityMETER Sport Stores Thailand — Research Master",
+  "nameEn": "Sport Stores",
+  "links": {
+   "OUT-SP-16fa8b070e51ec4cd7": "SC-001244",
+   "OUT-SP-3fcea0006a7336137b": "SC-006426",
+   "OUT-SP-7309eec3d3019d00e5": "SC-009298",
+   "OUT-SP-aeb8ad683ac28ca4e2": "VN-5523fa4482b213",
+   "OUT-SP-bb2ba020d3c93d20ea": "SC-001164",
+   "OUT-SP-dbfacd3fcaef8c2c62": "SC-001243"
+  }
+ },
  "listed": [
   {
    "count_level": [
@@ -246,7 +259,9 @@
     "source_named_host_not_field_verified",
     "source_qualified_named_host_identity",
     "source_qualified_primary_host_identity",
-    "source_qualified_dated_host_identity"
+    "source_qualified_dated_host_identity",
+    "named_host_evidence_not_field_verified",
+    "candidate_confirmed_by_citymeter_review"
    ]
   },
   {

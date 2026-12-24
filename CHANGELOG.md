@@ -1,0 +1,28 @@
+# Changelog — CityMETER · Apparel
+
+Newest first. Figures are listings in the research register on the day it was read, not a count of every shop in Thailand.
+
+## 0.2.1 — 2026-12-25
+
+- Listings linked to their mall or other venue by id: 1,061 → 1,406 (826 → 1,164 of those that pass the count rule), in 213 venues (152 before). Each of them shows the venue's name, its mark when there is one, and every building of the mall when CityMETER · Shopping Center has checked its site.
+- 332 of these links were candidates until the family's review confirmed them against an official page of the brand or of the mall that names the mall. They were written into the research register first and are read from there.
+- Listings without any point on the map: 810 → 648 (392 → 237 of those that pass the count rule). A linked listing without a point of its own stands on its venue's reference point, and the page says so.
+- Listings without a province: 101 → 98.
+- 19 listings whose own points lie more than 1 km from the confirmed venue stand on the venue's reference point.
+- 6 outlets that are also in the Sport Stores register under the same outlet id stand in the mall that register confirms: one shop, one mall in both demos.
+- The selected listing stands out on any ground: a larger pin on a plain disc inside its ring, with its brand mark beside it even where dozens of shops share one reference point.
+- A listing whose link to a venue is not confirmed reads “not linked to a venue yet”; it read “unclassified” before. It never says that the shop stands outside a mall.
+- 56 brand marks that sat small inside a wide blank margin are shown without it. No mark is cut, recoloured, redrawn or enlarged.
+- The research register was read again on 2026-12-25: 3,338 listings, 1,970 pass the count rule (1,967 before).
+
+## 0.2.0 — 2026-12-25
+
+- Every listing of the research register is on the page with its status, at the owner's request: 3,338 listings, 1,967 of them pass the sheet's count rule.
+- Brand marks (169 of 177 brands) and venue marks (69 venues): a file is matched by its SHA-256 and the brand id, a venue's by the venue id.
+- A listing in a mall shows the mall's whole campus in 3D (shared shell 0.7.8).
+- An area at zero has no label on the map. When the filters leave one brand, areas are read by its outlets.
+- A point the register has not verified is a hollow ring with the words “position not verified”. A source link whose address carries contact details is withheld; the site is named instead.
+
+## 0.1.0 — 2026-12-24
+
+- First release: the “branded shops” kind of the CityMETER demo family, on the code of CityMETER · Optical Shops 0.1.9, made at the owner's request.
