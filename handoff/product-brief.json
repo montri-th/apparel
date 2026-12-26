@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-apparel",
-  "productVersion": "0.3.5",
-  "updatedOn": "2026-12-25",
+  "productVersion": "0.3.6",
+  "updatedOn": "2026-12-26",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/apparel",
   "liveUrl": "https://montri-th.github.io/apparel/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/apparel/",
-  "releaseTag": "20261225-r8",
+  "releaseTag": "20261225-r9",
   "delivery": {
-    "cacheTag": "?v=20261225-r8"
+    "cacheTag": "?v=20261225-r9"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -53,7 +53,7 @@
     "passTheCountRule": 1970,
     "withoutAProvince": 98,
     "outOfTotals": 0,
-    "positionNotVerified": 173
+    "positionNotVerified": 158
   },
   "areaMeasure": "neighbourhoods and provinces count brands; districts and subdistricts count listings; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "areaLevels": {
@@ -67,9 +67,9 @@
     },
     "listings": {
       "withProvince": 3240,
-      "withDistrict": 2512,
-      "withSubdistrict": 2512,
-      "withoutAUsablePoint": 723,
+      "withDistrict": 2527,
+      "withSubdistrict": 2527,
+      "withoutAUsablePoint": 708,
       "pointInAnotherDistrict": 0,
       "pointOutsideTheOutlines": 5
     }
@@ -78,15 +78,15 @@
     "rule": "a listing outside every linked mall shows the building its own point stands in (3 m at a wall), else the nearest within 25 m, said as not confirmed (at the owner's request, release 0.3.0)",
     "module": "js/shell/venue-campus.js installPlaceBuildings",
     "measured": {
-      "on": "2026-12-25",
+      "on": "2026-12-26",
       "with": "CityMETER building footprints (V4); the page asks OpenStreetMap first, so a pin may read differently there",
-      "listingsOnTheirOwnPoint": 1285,
+      "listingsOnTheirOwnPoint": 1209,
       "noFootprintsThereToMeasure": 34,
-      "inside": 821,
-      "nearestUpTo5m": 53,
-      "nearest5to10m": 80,
-      "nearest10to25m": 114,
-      "noneWithin25m": 183
+      "inside": 759,
+      "nearestUpTo5m": 51,
+      "nearest5to10m": 77,
+      "nearest10to25m": 111,
+      "noneWithin25m": 179
     }
   },
   "firstAha": {
@@ -105,7 +105,7 @@
       ],
       "brands": 121,
       "totalBrands": 177,
-      "listings": 274,
+      "listings": 275,
       "totalListings": 3338
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
@@ -130,11 +130,11 @@
   },
   "venueLinks": {
     "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
-    "listings": 1406,
-    "passTheCountRule": 1164,
-    "confirmedByTheReviewOfPublicTenantRosters": 332,
-    "onTheVenuesReferencePoint": 365,
-    "venues": 213
+    "listings": 1482,
+    "passTheCountRule": 1176,
+    "confirmedByTheReviewOfPublicTenantRosters": 408,
+    "onTheVenuesReferencePoint": 399,
+    "venues": 226
   },
   "changes": {
     "from": "0.2.1",
@@ -153,8 +153,8 @@
     "master": {
       "title": "CityMETER Apparel Stores Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "67ae6f1d9d5d92103edd7e62482491e37da284d5bb117b1edf9b2d7b86d4f346",
-      "exportedOn": "2026-12-25",
+      "exportSha256": "276d60c32375711f694442885e55f2022e9b3c608fcb23422c974de8e45c1d40",
+      "exportedOn": "2026-12-26",
       "rows": 3338
     },
     "countRule": {
@@ -162,15 +162,15 @@
       "en": "One count per store or point of sale of the apparel brands in the research list, as the brand, a retailer or a shopping centre publishes it, with a province; listings waiting to be confirmed as a store or a counter are not counted."
     },
     "files": {
-      "data/shops.json": "e80c6bfe2848ef30a87ef829295a5515730d09d3864fa0d4b5aa2877f1c4f0ca",
-      "data/neighborhoods.geojson": "bd99eb77b735782c5376e4a72a97450470029869e85a730e896b0a02f9b45974",
-      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
-      "data/venue-buildings.geojson": "6d2e1652625a31b993483770677e89e12fc4e02128489733e17d172ba69e40d4",
-      "data/brand-logos.json": "7454f49d2828585e0ba211d10244ce83160e7977e33602baa601595730d6be4f",
-      "data/venue-logos.json": "9c858d0cf16800267323acb8c3ff94b02551698bd8bd10ef9083a655775664a7",
+      "data/shops.json": "7c1a3f787b32a07aa8c875aa1c5e6a17be976062bd371eea3c945cae4f53e166",
+      "data/neighborhoods.geojson": "a0ffb709cd8c7ce785da8464ea9132cf7cb6d28a763625c696cb4286b7351589",
+      "data/provinces.geojson": "366d599b4b6233b787fcd19c6dbbfedeaec112da044eb88d85feba93cc4d1ceb",
+      "data/venue-buildings.geojson": "1c622b4d3f991c264858a37f08059f5cf20551fe18493539521680e16c0e5a44",
+      "data/brand-logos.json": "62845c0edaf960836f685f1978109786543dfd3eb437ce6d3977a0d1d3003503",
+      "data/venue-logos.json": "513f20050814bc4a25d4b65cf169051aaa660b0e1cd2c86df0cccd7d3977f2fa",
       "assets/brand-logos.svg": "9fbea017d224095d03352b6a125ff45d2a19282b515e114ac43609c9414a7932",
-      "assets/venue-logos.svg": "36b8c403ff4ae7493d0fb173fe18e7bbd6af302d03a4d655537863b901846c7e",
-      "assets/brand-logos-manifest.json": "346a0cec70a622a3f45b6d8d16383a59eee5604b70e8ecc1ff6e785e5b942aab"
+      "assets/venue-logos.svg": "71dd0adc429960cfafa5abbf09bfc1f859db7304ccc7499212820d658e138d0b",
+      "assets/brand-logos-manifest.json": "b789fd4948f2fba98bcb8663f244ace061c6e78719deb4b7baea49c11df5ce21"
     },
     "counts": {
       "records": 3338,
@@ -180,17 +180,17 @@
       "outOfTotals": 0,
       "placed": 2690,
       "placedBy": {
-        "own": 1587,
+        "own": 1568,
         "host": 565,
-        "venue": 365,
-        "unverified": 173
+        "venue": 399,
+        "unverified": 158
       },
       "brands": 177,
       "listedBrands": 112,
       "provinces": 76,
-      "venues": 213,
+      "venues": 226,
       "neighbourhoods": 123,
-      "inNeighbourhoods": 1063,
+      "inNeighbourhoods": 1070,
       "segments": {
         "fashion": 729,
         "casual": 1338,
@@ -211,7 +211,7 @@
       "2026-10-21",
       "2026-11-07"
     ],
-    "exportedOn": "2026-12-25"
+    "exportedOn": "2026-12-26"
   },
   "areaContext": {
     "measure": "population-age-15-59",
@@ -235,8 +235,8 @@
       "spriteBytes": 870651
     },
     "venues": {
-      "withMark": 72,
-      "of": 213
+      "withMark": 73,
+      "of": 226
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },
