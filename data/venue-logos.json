@@ -1,32 +1,30 @@
 {
  "meta": {
-  "asOf": "2026-12-25",
-  "version": "2026-12-25-r1",
-  "count": 72,
+  "asOf": "2026-12-26",
+  "version": "2026-12-26-r1",
+  "count": 73,
   "sprites": [
    {
     "url": "assets/venue-logos.svg",
-    "sha256": "36b8c403ff4ae7493d0fb173fe18e7bbd6af302d03a4d655537863b901846c7e",
-    "revision": "36b8c403ff4a",
-    "bytes": 486117,
-    "symbols": 72
+    "sha256": "71dd0adc429960cfafa5abbf09bfc1f859db7304ccc7499212820d658e138d0b",
+    "revision": "71dd0adc4299",
+    "bytes": 496062,
+    "symbols": 73
    }
   ],
   "delivery": "renditions at most 160 px on the longer side (scripts/logo_sprite.py, rule r5-side160-svg30000-q90-ceil12000); never enlarged, recoloured or traced; a wide blank margin round a small mark is left out (shownBox)",
-  "registry": "CityMETER · Shopping Center demo, data/venue-logos.json (montri-th/shoppingcenter@89c6bcb), matched by venue id only",
+  "registry": "CityMETER · Shopping Center demo, data/venue-logos.json (montri-th/shoppingcenter@7bfcc70), matched by venue id only",
   "masterTab": "The research master of this demo collects no venue mark.",
-  "centersWithLogo": 72,
-  "centers": 213,
+  "centersWithLogo": 73,
+  "centers": 226,
   "roles": {
    "shared_chain_banner": 2,
    "shared_department_store_banner": 1,
-   "venue_specific": 69
+   "venue_specific": 70
   },
-  "sourceLinksWithheld": {
-   "line_id": 3
-  },
+  "sourceLinksWithheld": {},
   "status": "complete",
-  "coverage": "72 of 213 venues have a mark in the CityMETER · Shopping Center demo; the others show their names.",
+  "coverage": "73 of 226 venues have a mark in the CityMETER · Shopping Center demo; the others show their names.",
   "rights": "Venue marks remain the property of their owners; collecting a file is not a trademark licence.",
   "licenseNote": "โลโก้สถานที่เป็นของเจ้าของเครื่องหมาย การเก็บไฟล์ไว้แสดงในเดโมไม่ใช่ใบอนุญาตใช้เครื่องหมายการค้า"
  },
@@ -46,7 +44,7 @@
    "background": "#182327",
    "sourcePage": "https://www.siampremiumoutlets.com/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-12cffc2d06217373",
@@ -63,7 +61,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-udon/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-1b39cffe4ab6c770",
@@ -80,7 +78,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-salaya/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-1ed9cfc96f7d3e57",
@@ -97,7 +95,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-pattaya/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-23d26775dffb6c50",
@@ -114,7 +112,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.siamparagon.co.th/?lang=en",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-24c15d6d64ba6d33",
@@ -131,7 +129,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.centralpinklao.com/en",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-27246fa82872e4f6",
@@ -147,7 +145,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-27d8f3562a7d8e4c",
@@ -163,7 +161,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb",
+   "from": "montri-th/shoppingcenter@7bfcc70",
    "familyKey": "BVL-27d8f3562a7d8e4c"
   },
   {
@@ -180,7 +178,7 @@
    "height": 57.0,
    "background": "#E5E9E6",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-2c74555b81bc3894",
@@ -196,7 +194,7 @@
    "height": 45,
    "background": "#E5E9E6",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-2d5edcb653d30fd4",
@@ -212,7 +210,7 @@
    "height": 160,
    "background": "#FFFFFF",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-30a48c241e543d34",
@@ -229,7 +227,7 @@
    "background": "#182327",
    "sourcePage": "https://www.centralembassy.com/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-3777db826c685e0d",
@@ -246,7 +244,7 @@
    "background": "#182327",
    "sourcePage": "https://www.silomcomplex.co.th/en/home",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-3d94a67bd70b6945",
@@ -263,7 +261,7 @@
    "background": "#182327",
    "sourcePage": "https://www.onenimman.com/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-400861c42cc8af00",
@@ -280,7 +278,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Siam_Square_Logo.svg",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-40582615aaa65da1",
@@ -297,7 +295,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.emporium.co.th/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-41f6c18aa0d086c2",
@@ -314,7 +312,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.gaysornvillage.com/en/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-4224f1181abdf19c",
@@ -329,10 +327,8 @@
    "width": 160,
    "height": 160,
    "background": "#FFFFFF",
-   "sourceSite": "page.line.me",
-   "sourceWithheld": "line_id",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-45edcb7d24732ff4",
@@ -347,10 +343,8 @@
    "width": 160,
    "height": 160,
    "background": "#FFFFFF",
-   "sourceSite": "page.line.me",
-   "sourceWithheld": "line_id",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-48cc1ab9b18e83f3",
@@ -366,7 +360,7 @@
    "height": 74,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-51f8f7184a83ddaf",
@@ -383,7 +377,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.siamdiscovery.co.th/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-59179ce7e39f1837",
@@ -399,7 +393,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-6229fc0e08b3146f",
@@ -416,7 +410,7 @@
    "background": "#182327",
    "sourcePage": "https://www.siamcenter.co.th/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-6369e2e564920e0d",
@@ -432,7 +426,7 @@
    "height": 62,
    "background": "#E5E9E6",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-65108860287355cd",
@@ -448,7 +442,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb",
+   "from": "montri-th/shoppingcenter@7bfcc70",
    "familyKey": "BVL-65108860287355cd"
   },
   {
@@ -466,7 +460,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-chaengwattana/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-68ef52be5690270f",
@@ -483,7 +477,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://themalllifestore.com/branch/thapra",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-6de57f80a77409ee",
@@ -500,7 +494,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-westgate/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-70d04c26cd9ea94d",
@@ -517,7 +511,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.central.co.th/en/store",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-70d16b7422c4464d",
@@ -534,7 +528,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-rama-9/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-7237b47ac4bd7f68",
@@ -551,7 +545,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.fashionisland.co.th/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-7d4d4aebc089a1fd",
@@ -568,7 +562,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-rama-3/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-7dd80f34276c58b5",
@@ -585,7 +579,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.onebangkok.com/en/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-7e4917bb38535b17",
@@ -601,7 +595,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-88c9bfd02d75ea88",
@@ -618,7 +612,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://my.lotuss.com/branch/5032/th",
    "checkedOn": "2026-12-14",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-894e587d0e540718",
@@ -635,7 +629,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-chiangmai/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-8a8cd8d752f15540",
@@ -652,7 +646,7 @@
    "background": "#182327",
    "sourcePage": "https://dusitcentralpark.com/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-8d0862e76043aca6",
@@ -667,10 +661,8 @@
    "width": 160,
    "height": 160,
    "background": "#FFFFFF",
-   "sourceSite": "page.line.me",
-   "sourceWithheld": "line_id",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-8d31b8c822586880",
@@ -686,7 +678,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-8e348311ce7f2c40",
@@ -702,7 +694,7 @@
    "height": 44,
    "background": "#E5E9E6",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-8f1f55871709826c",
@@ -718,7 +710,7 @@
    "height": 34,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-8f8f3cb838c228cc",
@@ -735,7 +727,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-bangna/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-912a70b5a14fb704",
@@ -752,7 +744,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-ladprao/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-964e9772a643cc1a",
@@ -769,7 +761,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.centralworld.co.th/en",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-96b134a4f6fc55f6",
@@ -786,7 +778,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.centralwestville.com/en",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-97c53ca279a2aea1",
@@ -802,7 +794,7 @@
    "height": 120.0,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-98b18935c14e8f23",
@@ -819,7 +811,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.centralphuket.com/en",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-9cb3ef869b85148c",
@@ -836,7 +828,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.emquartier.co.th/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-a3085cf548599cae",
@@ -853,7 +845,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.iconsiam.com/en",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-a398f7f941968e7f",
@@ -869,7 +861,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-a82673189beba9de",
@@ -885,7 +877,7 @@
    "height": 55,
    "background": "#E5E9E6",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-aa091822ffce94a3",
@@ -901,7 +893,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb",
+   "from": "montri-th/shoppingcenter@7bfcc70",
    "familyKey": "BVL-aa091822ffce94a3"
   },
   {
@@ -918,7 +910,7 @@
    "height": 66.0,
    "background": "#E5E9E6",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-acef56ffd907acfa",
@@ -934,7 +926,7 @@
    "height": 45,
    "background": "#E5E9E6",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-b30c3d3f340a25ed",
@@ -950,7 +942,7 @@
    "height": 54.0,
    "background": "#E5E9E6",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-b6325adda59668cc",
@@ -966,7 +958,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb",
+   "from": "montri-th/shoppingcenter@7bfcc70",
    "familyKey": "BVL-b6325adda59668cc"
   },
   {
@@ -983,7 +975,7 @@
    "height": 45,
    "background": "#E5E9E6",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-bce9861b01941e1e",
@@ -999,7 +991,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb",
+   "from": "montri-th/shoppingcenter@7bfcc70",
    "familyKey": "BVL-bce9861b01941e1e"
   },
   {
@@ -1016,7 +1008,7 @@
    "height": 66.0,
    "background": "#E5E9E6",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-bf90f7f1cb1bdc94",
@@ -1032,7 +1024,7 @@
    "height": 160,
    "background": "#FFFFFF",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-c17dd33ce8df782c",
@@ -1049,7 +1041,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.mega-bangna.com/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-c912f33c179598d8",
@@ -1065,7 +1057,7 @@
    "height": 160,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-cdd4538ef0e0aaed",
@@ -1082,7 +1074,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-korat/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-d39b6051df36a55a",
@@ -1099,7 +1091,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-rama-2/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-dd51f18280b2d679",
@@ -1115,7 +1107,7 @@
    "height": 40,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-e32cbca6413c2ea9",
@@ -1131,7 +1123,23 @@
    "height": 65,
    "background": "#FFFFFF",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
+  },
+  {
+   "key": "VL-e58054ac6d586e5d",
+   "spriteId": "vlogo-e58054ac6d586e5d-s",
+   "file": "assets/venue-logos.svg",
+   "sourceSHA256": "e58054ac6d586e5d8b7817feee71405d65b1332574e8250f1a031c731f325937",
+   "sourceBytes": 7183,
+   "renditionSHA256": "e58054ac6d586e5d8b7817feee71405d65b1332574e8250f1a031c731f325937",
+   "renditionBytes": 7183,
+   "rendition": "original",
+   "mime": "image/svg+xml",
+   "width": 578.0,
+   "height": 110.7,
+   "background": "#E5E9E6",
+   "checkedOn": "2026-10-22",
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-ec32d46869918c89",
@@ -1147,7 +1155,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb",
+   "from": "montri-th/shoppingcenter@7bfcc70",
    "familyKey": "BVL-ec32d46869918c89"
   },
   {
@@ -1165,7 +1173,7 @@
    "background": "#182327",
    "sourcePage": "https://shoppingcenter.centralpattana.co.th/branch/central-eastville/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-f219ca8874ce865a",
@@ -1182,7 +1190,7 @@
    "background": "#E5E9E6",
    "sourcePage": "https://www.centralvillageoutlet.com/en",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-fa30b03f8494a745",
@@ -1198,7 +1206,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb",
+   "from": "montri-th/shoppingcenter@7bfcc70",
    "familyKey": "BVL-fa30b03f8494a745"
   },
   {
@@ -1216,7 +1224,7 @@
    "background": "#182327",
    "sourcePage": "https://emsphere.co.th/",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   },
   {
    "key": "VL-ffc18a96ed5c9ca6",
@@ -1232,7 +1240,7 @@
    "height": 50,
    "background": "#182327",
    "checkedOn": "2026-10-22",
-   "from": "montri-th/shoppingcenter@89c6bcb"
+   "from": "montri-th/shoppingcenter@7bfcc70"
   }
  ],
  "centers": [
@@ -1408,6 +1416,13 @@
    "id": "SC-001283",
    "name": "เซ็นทรัล เอ็มบาสซี",
    "key": "VL-30a48c241e543d34",
+   "role": "venue_specific",
+   "from": "shoppingcenter"
+  },
+  {
+   "id": "SC-001299",
+   "name": "เอ็ม บี เค เซ็นเตอร์",
+   "key": "VL-e58054ac6d586e5d",
    "role": "venue_specific",
    "from": "shoppingcenter"
   },
