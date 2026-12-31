@@ -1,0 +1,312 @@
+{
+ "schema": "citymeter-brand-groups/1",
+ "asOf": "2026-12-30",
+ "source": {
+  "th": "ชีตวิจัยบริษัทแม่ของแบรนด์ ทีมวิจัย Landometer อ่าน 30 ธ.ค. 2569 แต่ละแบรนด์มีหน้าอ้างอิงที่ผู้อ่านคนที่สองเปิดแล้วพบข้อความนั้น",
+  "en": "Research sheet of brands’ parent companies, Landometer research team, read 30 Dec 2026; each brand has a page where a second reader found it said"
+ },
+ "brands": 43,
+ "groups": {
+  "BR-015f84e8df82": {
+   "group": "COMO Group",
+   "th": "โคโม กรุ๊ป",
+   "basis": "other page",
+   "source": "comogroup.com",
+   "url": "https://www.comogroup.com/fashion/"
+  },
+  "BR-03a86f039d4f": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "annual report",
+   "source": "Central Retail รายงานที่ปรึกษาทางการเงินอิสระ",
+   "url": "https://www.centralretail.com/storage/document/shareholder-meetings/2025/crc-egm2025-1-invitation-full-en.pdf#page=240"
+  },
+  "BR-AP-002212de95e0d9df72": {
+   "group": "Pacifica Group",
+   "th": "แปซิฟิกา กรุ๊ป",
+   "basis": "other page",
+   "source": "pacifica.co.th",
+   "url": "https://pacifica.co.th/stores/"
+  },
+  "BR-AP-02fb25f564a9f2e4e7": {
+   "group": "United Lasting Group",
+   "th": "ยูไนเต็ด ลาสติ้ง กรุ๊ป",
+   "basis": "other page",
+   "source": "linkedin.com",
+   "url": "https://www.linkedin.com/company/ulg-united-lasting-group"
+  },
+  "BR-AP-0681c0b3731722d08f": {
+   "group": "Fast Retailing",
+   "th": "ฟาสต์ รีเทลลิ่ง",
+   "basis": "official page",
+   "source": "Fast Retailing",
+   "url": "https://www.fastretailing.com/employment/en/uniqlo/sea/storestaff/company.html"
+  },
+  "BR-AP-0a1ee88fe9b5236535": {
+   "group": "Pacifica Group",
+   "th": "แปซิฟิกา กรุ๊ป",
+   "basis": "official page",
+   "source": "Pacifica Group",
+   "url": "https://pacifica.co.th/brands/american-eagle/"
+  },
+  "BR-AP-0bda61a54af46aaba2": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "official page",
+   "source": "Central Marketing Group",
+   "url": "https://www.linkedin.com/posts/central-marketing-group-cmg-_central-marketing-group-cmg-a-subsidiary-activity-7054634783758323712-n8Oo"
+  },
+  "BR-AP-0fd6bce47971a0787e": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "official page",
+   "source": "Jelly Bunny",
+   "url": "https://jellybunny.com/pages/privacy-policy"
+  },
+  "BR-AP-1012cd2cd2dd9dfa65": {
+   "group": "KONAKA",
+   "th": "โคนากะ",
+   "basis": "official page",
+   "source": "SUIT SELECT Thailand",
+   "url": "https://www.suit-select.com/th/contact/"
+  },
+  "BR-AP-1508b697895abf03d5": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "other page",
+   "source": "centralretail.com",
+   "url": "https://www.centralretail.com/th/brands/100/%E0%B9%80%E0%B8%8B%E0%B9%87%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%B1%E0%B8%A5-%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95%E0%B8%95%E0%B8%B4%E0%B9%89%E0%B8%87-%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B9%8A%E0%B8%9B"
+  },
+  "BR-AP-1a637788c9e469bd4e": {
+   "group": "Al-Futtaim Group",
+   "th": "อัลฟุตไตม์ กรุ๊ป",
+   "basis": "other page",
+   "source": "jobthai.com",
+   "url": "https://www.jobthai.com/th/company/110772"
+  },
+  "BR-AP-249164cf9d433ea09c": {
+   "group": "Saha Group",
+   "th": "เครือสหพัฒน์",
+   "basis": "other page",
+   "source": "posttoday.com",
+   "url": "https://www.posttoday.com/lifestyle/323784"
+  },
+  "BR-AP-2d6f007491b6300ce5": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "official page",
+   "source": "หอการค้าไทย-อิตาเลียน",
+   "url": "https://www.thaitch.org/membership-directory/corporate/1433662"
+  },
+  "BR-AP-318d297e7555b952fd": {
+   "group": "Levi Strauss & Co.",
+   "th": "ลีวาย สเตราส์ แอนด์ โค",
+   "basis": "official page",
+   "source": "Levi Strauss & Co.",
+   "url": "https://www.levistrauss.com/2024/05/01/growing-levis-thailand/"
+  },
+  "BR-AP-39d3645565c91a6d32": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "other page",
+   "source": "mgronline.com",
+   "url": "https://mgronline.com/business/detail/9690000067123"
+  },
+  "BR-AP-3c103538dfa34e6b41": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "official page",
+   "source": "Jaspal Group privacy notice",
+   "url": "https://www.lynaround.com/en/policies/privacy-policy"
+  },
+  "BR-AP-3df3c6f87eb6f80559": {
+   "group": "Saha Group",
+   "th": "เครือสหพัฒน์",
+   "basis": "other page",
+   "source": "matichon.co.th",
+   "url": "https://www.matichon.co.th/economy/news_4057737"
+  },
+  "BR-AP-4c9886c62396330830": {
+   "group": "Tanachira Group",
+   "th": "ธนจิรา",
+   "basis": "official page",
+   "source": "Tanachira",
+   "url": "https://www.tanachira.co.th/en/newsroom/news/471/ganni-opens-its-5th-store-at-emquartier-reinforcing-tanachira-group-s-strength-in-the-fashion-business"
+  },
+  "BR-AP-4dd5c2e811e414e475": {
+   "group": "LME",
+   "th": "แอลเอ็มอี",
+   "basis": "official page",
+   "source": "LME",
+   "url": "https://www.lme.co.th/portfolio/espada/"
+  },
+  "BR-AP-7f532cdb8518e7b06c": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "official page",
+   "source": "Jaspal employer profile on JobThai",
+   "url": "https://www.jobthai.com/th/company/job/1909432"
+  },
+  "BR-AP-85df247dca82bfeb62": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "news",
+   "source": "Jaspal Group on RYT9",
+   "url": "https://www.ryt9.com/en/prg/12718971"
+  },
+  "BR-AP-8def3bf5d78abb247b": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "news",
+   "source": "Inside Retail Asia",
+   "url": "https://insideretail.asia/2026/07/13/thai-fashion-retailer-jaspal-appoints-damien-corcoran-as-ceo/"
+  },
+  "BR-AP-9be28bbe03fa7c43e9": {
+   "group": "H&M Group",
+   "th": "เอชแอนด์เอ็ม กรุ๊ป",
+   "basis": "other page",
+   "source": "hmgroup.com",
+   "url": "https://hmgroup.com/about-us/corporate-governance/company-management/"
+  },
+  "BR-AP-9c88ccfb5d95ba299c": {
+   "group": "Tanachira Group",
+   "th": "ธนจิรา",
+   "basis": "official page",
+   "source": "Tanachira",
+   "url": "https://www.tanachira.co.th/en/newsroom/news/367/tanachira-group-celebrates-10-years-of-marimekko-in-thailand-thanking-valued-customers-for-building-a-community-of-inspiration"
+  },
+  "BR-AP-a1b062ec5ae8f3bc1c": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "official page",
+   "source": "หอการค้าไทย-อิตาเลียน",
+   "url": "https://www.thaitch.org/membership-directory/corporate/1433662"
+  },
+  "BR-AP-a81d9ebad28b7d6224": {
+   "group": "Mud & Hound",
+   "th": "มัด แอนด์ ฮาวด์",
+   "basis": "annual report",
+   "source": "Mud & Hound – SET disclosure",
+   "url": "https://weblink.set.or.th/dat/news/202604/1363NWS010420261918026650E.pdf#page=2"
+  },
+  "BR-AP-b82e2178ecf4d0c585": {
+   "group": "H&M Group",
+   "th": "เอชแอนด์เอ็ม กรุ๊ป",
+   "basis": "official page",
+   "source": "H&M Group",
+   "url": "https://hmgroup.com/news/hms-first-store-in-thailand-opens-its-doors/"
+  },
+  "BR-AP-b9b03c81e0ddb84388": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "official page",
+   "source": "LYN",
+   "url": "https://www.lynaccs.com/pages/our-story"
+  },
+  "BR-AP-db750d1f6e9a88b422": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "other page",
+   "source": "g2000.co.th",
+   "url": "https://g2000.co.th/blogs/news/centralworld-asia-flagship-store-opening"
+  },
+  "BR-AP-e3d6d3438166a54b93": {
+   "group": "Giordano International",
+   "th": "จิออดาโน",
+   "basis": "official page",
+   "source": "Giordano Thailand",
+   "url": "https://giordano.co.th/th/policies/terms-of-service"
+  },
+  "BR-AP-ed671018dfa552e4a4": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "official page",
+   "source": "Lyn Around",
+   "url": "https://www.lynaround.com/en/policies/privacy-policy"
+  },
+  "BR-AP-edc7f37cab96cdfdec": {
+   "group": "United Lasting Group",
+   "th": "ยูไนเต็ด ลาสติ้ง กรุ๊ป",
+   "basis": "official page",
+   "source": "United Lasting Group",
+   "url": "https://ulg.co.th/brand-partnerships/"
+  },
+  "BR-AP-f1abe1b083d12d181a": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "other page",
+   "source": "centralretail.com",
+   "url": "https://www.centralretail.com/en/brands/100/central-marketing-group"
+  },
+  "BR-AP-f7f936fec209205c5a": {
+   "group": "COMO Group",
+   "th": "โคโม กรุ๊ป",
+   "basis": "other page",
+   "source": "comogroup.com",
+   "url": "https://www.comogroup.com/about-us/"
+  },
+  "BR-AP-f83cff8066af378d59": {
+   "group": "Jaspal Group",
+   "th": "ยัสปาล กรุ๊ป",
+   "basis": "news",
+   "source": "MarketThink",
+   "url": "https://www.marketthink.co/36411"
+  },
+  "BR-SP-013": {
+   "group": "adidas AG",
+   "th": "อาดิดาส",
+   "basis": "annual report",
+   "source": "adidas Annual Report",
+   "url": "https://report.adidas-group.com/2025/en/additional-information/declaration-of-support.html"
+  },
+  "BR-SP-014": {
+   "group": "Nike, Inc.",
+   "th": "ไนกี้",
+   "basis": "annual report",
+   "source": "NIKE Annual Report",
+   "url": "https://investors.nike.com/_assets/_8b9bd9202cde5f4dd21362c85b62eea9/nike/db/950/9324/annual_report/354352%281%29_76_Nike-Inc_COMBO_WR_R1.pdf#page=163"
+  },
+  "BR-SP-015": {
+   "group": "Under Armour, Inc.",
+   "th": "อันเดอร์ อาร์เมอร์",
+   "basis": "annual report",
+   "source": "Under Armour SEC Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1336917/000114036126028573/ef20077982_ars.pdf#page=68"
+  },
+  "BR-SP-016": {
+   "group": "PUMA",
+   "th": "พูม่า",
+   "basis": "official page",
+   "source": "PUMA Thailand",
+   "url": "https://th.puma.com/th/en/imprint/IMPRINT.html"
+  },
+  "BR-SP-020": {
+   "group": "ASICS",
+   "th": "เอสิคซ์",
+   "basis": "official page",
+   "source": "ASICS Thailand",
+   "url": "https://www.asics.com/th/en-th/termsconditions"
+  },
+  "BR-SP-082": {
+   "group": "Thai Outdoor Group",
+   "th": "ไทย เอาท์ดอร์ กรุ๊ป",
+   "basis": "official page",
+   "source": "Thai Outdoor Group",
+   "url": "https://www.thaioutdoorgroup.com/wp-content/uploads/2022/12/Company-Profile-Nov2022.pdf#page=1"
+  },
+  "BR-SP-D2c6a4433e83": {
+   "group": "Thai Outdoor Group",
+   "th": "ไทย เอาท์ดอร์ กรุ๊ป",
+   "basis": "official page",
+   "source": "Thai Outdoor Group",
+   "url": "https://www.thaioutdoorgroup.com/brands/dickies/"
+  },
+  "BR-de56d0c68ff0": {
+   "group": "Mud & Hound",
+   "th": "มัด แอนด์ ฮาวด์",
+   "basis": "annual report",
+   "source": "Mud & Hound 56-1 One Report",
+   "url": "https://www.thaibma.or.th/Download/prospetus/MUD255A/%285%29130202_25650624.pdf#page=10"
+  }
+ }
+}
