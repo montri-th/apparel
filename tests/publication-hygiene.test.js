@@ -55,8 +55,9 @@ const phoneIn = text => PHONE_ANYWHERE.exec(thaiDigits(text)) || PHONE_ANYWHERE.
 const afterHost = link => decoded(link.replace(/^https?:\/\/[^/?#]+/, ''));
 const phoneAtLinkEnd = link => afterHost(link).split(/[?#&=]/).map(piece => PHONE_AT_END.exec(piece)).find(Boolean);
 const hostOf = link => link.replace(/^https?:\/\//, '').split(/[/?#]/)[0].toLowerCase();
+const PERSON = /^https?:\/\/(?:[^/?#]+\.)?linkedin\.com\/in\//i;          // a person's own page is that person's account
 /** What a published link's own text gives away, or ''. */
-const contactIn = link => (phoneIn(link) || phoneAtLinkEnd(link) ? 'telephone' : EMAIL.test(afterHost(link)) ? 'email' : LINE_HOST.test(hostOf(link)) || LINE_IN_TEXT.test(afterHost(link)) ? 'line_id' : HANDLE.test(afterHost(link).split(/[?#]/)[0]) ? 'account_handle' : '');
+const contactIn = link => (phoneIn(link) || phoneAtLinkEnd(link) ? 'telephone' : EMAIL.test(afterHost(link)) ? 'email' : LINE_HOST.test(hostOf(link)) || LINE_IN_TEXT.test(afterHost(link)) ? 'line_id' : HANDLE.test(afterHost(link).split(/[?#]/)[0]) || PERSON.test(link) ? 'account_handle' : '');
 
 function files(dir, out = []) {
   for (const name of readdirSync(dir)) {
