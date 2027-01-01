@@ -222,13 +222,15 @@
    "official_locator_point_unverified"
   ],
   "host": [
-   "host_context_only"
+   "host_context_only",
+   "host_venue_linked"
   ],
   "unverified": [
    "not_collected"
   ],
   "unverifiedRole": [
-   "not_collected"
+   "not_collected",
+   "no_selected_outlet_point"
   ],
   "rejected": [
    "source_point_held"
